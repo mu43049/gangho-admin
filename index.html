@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#141b1f">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src https://kuvtcwmztiaakjuclcrp.supabase.co http://127.0.0.1:* http://localhost:*; form-action 'none'; base-uri 'none'">
+<link rel="icon" href="data:,">
+<title>강호무쌍 관리</title>
+<style>
+:root{--bg:#141b1f;--in:#0e1417;--up:#1d272c;--line:#324047;--edge:#6b7f86;--tx:#e9efed;--sub:#a9b8b7;--jade:#63d2ab;--jade2:#2f9c79;--ink:#08201a;--gold:#e8bd6a;--red:#f7988a;--redbg:#3a2022;color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,p,ul,dl,dd,dt{margin:0;padding:0}ul{list-style:none}
+h1{font-size:21px;line-height:1.3;font-weight:700}h2{font-size:19px;line-height:1.35;font-weight:700}h3{font-size:17px;font-weight:700}
+button,input,select,textarea{font:inherit;color:inherit;max-width:100%}
+button{min-height:44px;min-width:44px;padding:8px 14px;border:1px solid var(--edge);border-radius:6px;background:var(--up);cursor:pointer;line-height:1.3;touch-action:manipulation}
+button:active{background:#2a373d}
+button.main{background:var(--jade);border-color:var(--jade);color:var(--ink);font-weight:700}
+button.main:active{background:#4db993}
+button.red{border-color:var(--red);color:var(--red);background:var(--redbg)}
+button.text{border-color:transparent;background:none;color:var(--jade);padding:8px 10px}
+button.on{border-color:var(--jade);color:var(--jade);font-weight:700}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--jade);outline-offset:2px}
+input,select,textarea{width:100%;min-height:46px;padding:9px 12px;background:var(--in);border:1px solid var(--edge);border-radius:6px}
+textarea{min-height:96px;resize:vertical;display:block}
+input::placeholder,textarea::placeholder{color:#8b9b9b;opacity:1}
+input[type=checkbox],input[type=radio]{width:22px;height:22px;min-height:0;flex:none;accent-color:var(--jade);margin:0}
+label.f{display:block}label.f>span{display:block;margin-bottom:4px;font-weight:600}
+label.f>small{display:block}
+small,.sub{font-size:16px;color:var(--sub)}
+label.ck{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
+form,.stack{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row>.grow{flex:1 1 0;min-width:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:start}
+#test{background:var(--gold);color:#2b1d00;padding:4px 16px;font-weight:700}
+#gate{max-width:440px;margin:0 auto;padding:48px 20px;display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+#gate h1{font-size:26px}
+#app>header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px;min-height:57px;padding:6px 8px 6px 16px}
+#app>header h1{flex:1;min-width:0}
+main{padding:18px 16px 110px;max-width:1000px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--in);border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1 1 0;min-width:0;min-height:58px;padding:6px 2px;border:0;border-top:3px solid transparent;border-radius:0;background:none;color:var(--sub);white-space:nowrap}
+nav button.on{color:var(--jade);border-top-color:var(--jade)}
+nav .brand{display:none}
+.wide,.wi{display:none!important}
+b.n{color:var(--gold);margin-left:4px}
+.sec{padding:20px 0;border-top:1px solid var(--line);display:grid;gap:12px;grid-template-columns:minmax(0,1fr);align-content:start}
+.sec:first-child{border-top:0;padding-top:0}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+.nums>*{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:9px 0;border-bottom:1px solid var(--line)}
+.nums dt{color:var(--sub)}.nums dd{font-weight:700;font-size:19px;font-variant-numeric:tabular-nums}
+.nums.one{grid-template-columns:minmax(0,1fr)}.nums.one>:last-child{border-bottom:0}.stack>div:empty{display:none}
+.now{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.now strong{font-size:44px;line-height:1.1;color:var(--jade)}
+.bars{display:grid;gap:2px}
+.bars li{display:grid;grid-template-columns:104px minmax(0,1fr) 56px;gap:10px;align-items:center;min-height:28px}
+.bars .k{color:var(--sub);white-space:nowrap}.bars .v{text-align:right;font-variant-numeric:tabular-nums}
+.bars i,.meter i{display:block;height:14px;background:var(--jade2);border-radius:0 4px 4px 0}
+.bars li:hover{background:var(--up)}
+.meter{background:var(--in);border:1px solid var(--line);border-radius:0 5px 5px 0}
+.list>li{padding:14px 0;border-top:1px solid var(--line);display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+.list>li:first-child{border-top:0}
+.pick{display:block;width:100%;text-align:left;border:0;border-radius:0;background:none;padding:12px 0}
+.list>li.p{padding:0}
+.pick:hover .nm{text-decoration:underline}
+.nm{font-weight:700;font-size:17px}
+.tag{display:inline-block;border:1px solid var(--edge);border-radius:4px;padding:0 7px;margin:1px 0 1px 6px;color:var(--sub);line-height:1.5}
+.tag.r{border-color:var(--red);color:var(--red)}.tag.g{border-color:var(--gold);color:var(--gold)}.tag.j{border-color:var(--jade);color:var(--jade)}
+.say{white-space:pre-wrap;background:var(--in);border-left:3px solid var(--line);padding:8px 12px}
+.say.hid{color:var(--sub);text-decoration:line-through}
+.code{font-size:21px;font-weight:700;letter-spacing:.06em;color:var(--jade);user-select:all}
+.warn{border-left:3px solid var(--gold);background:#2b2619;padding:10px 12px}
+.err{color:var(--red);font-weight:600}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:10px;background:var(--up);border-radius:6px}
+.item .w{grid-column:1/-1}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px}
+details{border-top:1px solid var(--line)}details:first-child{border-top:0}
+summary{min-height:56px;display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;padding:6px 0}
+summary::-webkit-details-marker{display:none}
+summary h2{flex:1}
+summary::after{content:"열기";color:var(--jade)}details[open]>summary::after{content:"닫기"}
+details>div,details>form{padding:4px 0 22px}
+dialog{width:min(460px,calc(100vw - 24px));max-height:calc(100dvh - 32px);overflow:auto;background:var(--up);color:var(--tx);border:1px solid var(--edge);border-radius:10px;padding:20px}
+dialog::backdrop{background:rgba(4,8,10,.72)}
+dialog .stack>p{white-space:pre-wrap}
+dialog .menu{display:grid;gap:8px}dialog .menu button{text-align:left;min-height:52px}
+#toast{position:fixed;left:12px;right:12px;bottom:calc(72px + env(safe-area-inset-bottom));z-index:20;margin:auto;max-width:520px;padding:12px 16px;background:#dff5ec;color:#0c2a20;border-radius:8px;font-weight:600;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+#toast.bad{background:#ffd9d2;color:#481009}
+@media(min-width:900px){
+ .only-m{display:none!important}.wi{display:inline!important}#test{padding-left:244px}.wide{display:block!important}
+ nav{top:0;right:auto;width:212px;flex-direction:column;gap:2px;border-top:0;border-right:1px solid var(--line);padding:14px 10px;overflow:auto}
+ nav .brand{display:block;font-weight:700;font-size:19px;padding:6px 12px 16px}
+ nav button{flex:none;min-height:46px;text-align:left;padding:8px 12px;border-top:0;border-left:3px solid transparent}
+ nav button.on{border-left-color:var(--jade);background:var(--up)}
+ #app{padding-left:212px}#app>header{padding:6px 32px}
+ main{padding:24px 32px 60px}
+ .nums:not(.one){grid-template-columns:repeat(4,minmax(0,1fr));column-gap:32px}
+ .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px;align-items:start}
+ .cols>.sec{border-top:0;padding-top:0}
+ #toast{left:236px;bottom:24px}
+}
+@media(prefers-reduced-motion:no-preference){dialog[open]{animation:up .14s ease-out}@keyframes up{from{transform:translateY(10px);opacity:.4}}}
+</style>
+</head>
+<body>
+<div id="test" hidden>시험 서버에 붙어 있습니다</div>
+<div id="gate"><p class="sub">불러오는 중</p></div>
+<div id="app" hidden><header></header><main></main><nav aria-label="화면"></nav></div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<noscript>자바스크립트를 켜야 합니다.</noscript>
+<script>
+'use strict';
+const REAL='https://kuvtcwmztiaakjuclcrp.supabase.co',KEY='sb_publishable_s3pEN8s78SMMDA2GY45bhQ_iBeH6rKr',NOWVER=140;
+// 시험 주소는 이 기계(127.0.0.1, localhost)만 받는다. 다른 주소면 비밀번호가 샐 수 있어 무시한다
+const API=(()=>{const m=/^#api=(http:\/\/(?:127\.0\.0\.1|localhost)(?::\d{1,5})?)\/?$/.exec(location.hash);return m?m[1]:REAL})();
+const TKEY='gh_adm_tok|'+API;
+// 영웅: [번호, 이름, 칭호, 등급]
+const HEROES=[["baek","백리현","떠돌이 검객",3],["jeong","전정호","외전에서 온 남자",3],["seongje","김성제","외전의 아이언 장인",3],["junyoung","배준영","신화가 된 근육",5],["hyeon","천현성","하늘을 등진 천마",5],["museung","정무승","구름 위의 검선",5],["hanseol","한설아","빙백여제",5],["jeokyo","적요화","혈천마녀",5],["hwi","남궁휘","창천검제",5],["seorin","백서린","백련성녀",5],["cheonse","묵천세","녹림대제",5],["doyeon","사도연","만독귀비",5],["hyeokmu","혁련무","수라마존",5],["cheongun","청운","무당의 구름",4],["dojin","팽도진","하북의 큰 칼",4],["jerin","제갈린","천기서생",4],["choyeong","초영","약왕곡의 침",4],["heukmyo","흑묘","달 없는 밤",4],["hahu","하후강","장강의 쇠사슬",4],["yohui","요희","염화의 무희",4],["gwimyeon","귀면","가면 쓴 뇌마",4],["aran","아란","밀림의 딸",4],["seolmu","설무","빙궁의 문지기",4],["jeongho","전정호","외전의 주인",6],["dang","당서율","당가의 막내",3],["cheol","철우","소림 속가제자",3],["seol","설하린","북해의 빙공 고수",3],["mok","목영","개방의 후개",3],["yeon","연비","하오문의 그림자",3],["hwa","화린","염도문의 마지막 제자",3],["geum","금소리","떠도는 악사",3],["ryeong","독고령","천마의 딸",3],["so","소령","유성문의 달지기",3],["ju","주백","술 취한 신선",3],["cheon","천고","북 치는 거한",3],["un","운학","떠도는 서생",3],["mae","매희","흑시루의 무희",3],["aro","아로","북방의 사냥꾼",3],["gyeon","견무","기관 만드는 소년",3],["hon","혼야","저승의 길잡이",3],["byeol","별하","별을 읽는 이",3],["yang","양백","태양궁의 후계자",3]];
+const NOSHARD=['jeongho'],TIER={6:'유일',5:'신화',4:'전설',3:'일반'},EL={metal:'정',fire:'마',water:'빙',wood:'독',earth:'패'};
+const twin=n=>HEROES.filter(h=>h[1]===n).length>1,HN={};for(const h of HEROES)HN[h[0]]=twin(h[1])?h[1]+'('+h[2]+')':h[1];
+const KIND=[['jade','옥'],['gold','강호무쌍 금전'],['iron','강호무쌍 정철'],['bgold','비무록 금전'],['biron','비무록 정철'],['qi','비무록 공력'],['astone','각성석'],['dust','인연 가루'],['hero','영웅'],['shard','영웅 조각']],KN=Object.fromEntries(KIND);
+const ERR={auth:'다시 들어와 주세요.',lock:'너무 여러 번 시도했습니다. 10분 뒤에 다시 하세요.',short:'비밀번호는 10자 이상, 72바이트 이하로 정하세요.',done:'이미 처음 설정을 마쳤습니다. 비밀번호로 들어가세요.',bad:'넣은 값이 맞지 않습니다.',none:'찾을 수 없습니다. 이미 없어졌을 수 있습니다.',items:'물건을 다시 확인하세요. 개수는 1 이상이고 12가지까지입니다.',title:'제목을 넣으세요.',code:'쿠폰 번호는 한글, 영어 대문자, 숫자로 2~20자입니다.',already:'이미 있는 번호입니다.',nick_bad:'쓸 수 없는 별호입니다. 한글, 영어, 숫자로 2~10자이고 운영자 같은 말은 안 됩니다.',nick_used:'이미 다른 사람이 쓰는 별호입니다.',net:'서버에 닿지 않습니다. 인터넷을 확인하고 다시 하세요.',netw:'답을 받지 못했습니다. 이미 되었을 수 있으니 목록이나 기록을 먼저 확인하세요.',srv:'서버에 문제가 있습니다. 잠시 뒤에 다시 하세요.'};
+const READ=['state','stats','users','user','mails','coupons','chat','reports','guilds','log','login','logout'];
+const why=c=>ERR[c]||'하지 못했습니다. ('+c+')';
+class Bad extends Error{constructor(c){super(c);this.c=c}}
+
+// 화면 조각. 글은 늘 글자(textNode)로만 넣는다
+function h(t,p,...k){const e=document.createElement(t);for(const a in p||{}){const v=p[a];if(v==null||v===false)continue;if(a==='class')e.className=v;else if(a.startsWith('on'))e.addEventListener(a.slice(2),v);else if(a in e&&a!=='list'&&typeof v!=='string')e[a]=v;else e.setAttribute(a,v)}add(e,k);if(p&&t==='input'&&typeof p.value==='string')e.value=p.value;return e}
+function add(e,k){for(const x of k.flat(9))if(x!=null&&x!==false)e.append(x instanceof Node?x:document.createTextNode(String(x)))}
+const $=s=>document.querySelector(s),put=(e,...k)=>{e.replaceChildren();add(e,k);return e};
+const num=n=>Number(n||0).toLocaleString('ko-KR');
+const UNIT=['','만','억','조','경','해','자','양','구','간','정','재','극','항하사','아승기','나유타'];
+function big(n){n=Number(n)||0;let i=0;while(n>=1e4&&i<UNIT.length-1){n/=1e4;i++}return (i?+n.toFixed(n<100?1:0):Math.round(n)).toLocaleString('ko-KR')+UNIT[i]}
+function read(n){const o=[];for(let i=0;n>0;i++){const r=n%1e4;if(r)o.unshift(r.toLocaleString('ko-KR')+UNIT[i]);n=Math.floor(n/1e4)}return o.join(' ')}
+const KST={timeZone:'Asia/Seoul'},day=d=>new Intl.DateTimeFormat('sv-SE',KST).format(d||new Date());
+function when(t){if(!t)return '없음';const d=new Date(t),y=day(d).slice(0,4)!==day().slice(0,4);return new Intl.DateTimeFormat('ko-KR',{...KST,year:y?'numeric':undefined,month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(d)}
+const ago=s=>s<60?'방금':s<3600?Math.floor(s/60)+'분 전':s<86400?Math.floor(s/3600)+'시간 전':Math.floor(s/86400)+'일 전';
+const itemName=k=>{k=String(k);const [a,b]=k.split(':');return b?(a==='hero'?'영웅 ':'')+(HN[b]||b)+(a==='shard'?' 조각':''):KN[k]||k};
+const items=l=>Array.isArray(l)&&l.length?l.map(q=>itemName(q[0])+' '+num(q[1])).join(', '):'물건 없음';
+const int=v=>{v=String(v).replace(/[,\s]/g,'');return /^\d{1,15}$/.test(v)?Number(v):null};
+const bytes=n=>n>=1048576?(n/1048576).toFixed(1)+'MB':n>=1024?Math.round(n/1024)+'KB':num(n)+'바이트';
+
+let tok='';const S={v:'',arg:null,to:null,ul:null,cfg:null,rep:0,seg:'rep'};
+const keep=t=>{tok=t;try{t?sessionStorage.setItem(TKEY,t):sessionStorage.removeItem(TKEY)}catch(e){}};
+async function call(op,p){
+ const mine=tok,c=new AbortController(),tm=setTimeout(()=>c.abort(),20000);let r,j;
+ try{r=await fetch(API+'/rest/v1/rpc/gh_admin',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({op,tok:mine,p:p||{}}),signal:c.signal,cache:'no-store',credentials:'omit'});if(r.ok)j=await r.json()}
+ catch(e){throw new Bad(READ.includes(op)?'net':'netw')}finally{clearTimeout(tm)}
+ if(!r.ok||!j||typeof j!=='object')throw new Bad('srv');
+ if(!j.ok){if(j.err==='auth'&&!['login','setup','pw'].includes(op)){if(mine===tok&&tok){keep('');gate('시간이 지났거나 다른 곳에서 들어왔습니다. 다시 들어와 주세요.')}throw new Bad('auth')}throw new Bad(j.err||'srv')}
+ return j}
+let tt;function toast(m,bad){const t=$('#toast');t.className=bad?'bad':'';t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,bad?7000:3500)}
+function oops(e){if(e instanceof Bad){if(e.c!=='auth')toast(why(e.c),1)}else{console.error(e);toast('화면에 문제가 생겼습니다. 새로고침해 주세요.',1)}}
+// 단추 하나는 일이 끝날 때까지 다시 눌리지 않는다
+async function act(b,f){if(b.disabled)return;b.disabled=true;b.setAttribute('aria-busy','true');try{return await f()}catch(e){oops(e)}finally{b.disabled=false;b.removeAttribute('aria-busy')}}
+const btn=(t,f,c,x)=>h('button',{type:'button',class:c,...x,onclick:e=>act(e.currentTarget,f)},t);
+function form(f,...k){const e=h('form',{novalidate:true,onsubmit:v=>{v.preventDefault();act(e.querySelector('button[type=submit]'),f)}},k);return e}
+const send=(t,c)=>h('button',{type:'submit',class:c||'main'},t);
+const field=(t,i,s)=>h('label',{class:'f'},h('span',null,t),i,s&&h('small',null,s));
+const tag=(t,c)=>h('span',{class:'tag '+(c||'')},t);
+function modal(make,sheet){return new Promise(ok=>{let v;const d=h('dialog'),done=x=>{v=x;d.close()};add(d,[make(done)]);d.addEventListener('close',()=>{d.remove();ok(v)});if(sheet)d.addEventListener('click',e=>{if(e.target===d)d.close()});$('#toast').hidden=true;document.body.append(d);d.showModal()})}
+const ask=(t,lines,yes,red)=>modal(done=>h('div',{class:'stack'},h('h2',null,t),lines.map(x=>x&&h('p',null,x)),h('div',{class:'two'},h('button',{type:'button',onclick:()=>done(false)},'그만두기'),h('button',{type:'button',class:red?'red':'main',onclick:()=>done(true)},yes))));
+async function copy(t){let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){const a=h('textarea',{readonly:'',style:'position:fixed;top:0;opacity:0'});a.value=t;(document.querySelector('dialog[open]')||document.body).append(a);a.select();try{ok=document.execCommand('copy')}catch(x){}a.remove()}toast(ok?'복사했습니다: '+t:'복사하지 못했습니다. 번호를 길게 눌러 복사하세요.',!ok)}
+
+// 들어가기
+const pwErr=(a,b)=>[...a].length<10?'비밀번호는 10자 이상이어야 합니다.':new TextEncoder().encode(a).length>72?'비밀번호가 너무 깁니다. 영어와 숫자는 72자, 한글은 24자까지입니다.':a!==b?'두 비밀번호가 서로 다릅니다.':'';
+const pwIn=(ac,id)=>h('input',{type:'password',autocomplete:ac,name:id,required:'',autocapitalize:'off',spellcheck:'false'});
+const who=()=>h('input',{type:'text',name:'username',autocomplete:'username',value:'강호무쌍 운영자',hidden:true,tabindex:'-1'});
+async function gate(msg){
+ document.querySelectorAll('dialog').forEach(d=>d.close());$('#app').hidden=true;put($('main'));S.ul=S.cfg=S.to=null;const g=$('#gate');g.hidden=false;put(g,h('h1',null,'강호무쌍 관리'),h('p',{class:'sub'},'불러오는 중'));
+ let r;try{r=await call('state')}catch(e){put(g,h('h1',null,'강호무쌍 관리'),h('p',{class:'err',role:'alert'},why(e.c)),btn('다시 해 보기',()=>gate(msg),'main'));return}
+ r.ready?login(msg):setup()}
+function login(msg){
+ const p=pwIn('current-password','password'),er=h('p',{class:'err',role:'alert'},msg||'');
+ put($('#gate'),h('h1',null,'강호무쌍 관리'),form(async()=>{er.textContent='';if(!p.value){er.textContent='비밀번호를 넣으세요.';return p.focus()}
+  try{const r=await call('login',{pw:p.value});p.value='';enter(r.tok)}catch(e){er.textContent=e.c==='auth'?'비밀번호가 다릅니다.':why(e.c);p.select()}},who(),field('비밀번호',p),er,send('들어가기')));p.focus()}
+function setup(){
+ const c=h('input',{type:'text',autocomplete:'off',autocapitalize:'characters',spellcheck:'false',name:'start'}),a=pwIn('new-password','new-password'),b=pwIn('new-password','new-password2'),er=h('p',{class:'err',role:'alert'});
+ put($('#gate'),h('h1',null,'처음 설정'),h('p',{class:'sub'},'관리 페이지에 들어갈 비밀번호를 정합니다. 한 번만 하면 됩니다.'),form(async()=>{
+  const x=!c.value.trim()?'시작 번호를 넣으세요.':pwErr(a.value,b.value);er.textContent=x;if(x)return;
+  try{const r=await call('setup',{code:c.value,pw:a.value});a.value=b.value=c.value='';enter(r.tok)}catch(e){if(e.c==='done')return gate(why('done'));if(e.c==='netw')return gate('답을 받지 못했습니다. 방금 정한 비밀번호로 들어가 보세요.');er.textContent=e.c==='auth'?'시작 번호가 다릅니다.':why(e.c)}},
+  who(),field('시작 번호',c),field('새 비밀번호',a,'10자 이상'),field('새 비밀번호 한 번 더',b),er,send('정하고 들어가기')))}
+function enter(t){keep(t);$('#gate').hidden=true;put($('#gate'));$('#app').hidden=false;go('home',null,'replace')}
+
+// 화면 옮기기
+const VIEW={home:['현황',home],users:['유저',users],user:['유저 정보',user],gift:['선물',gift],talk:['대화와 신고',talk],coupon:['쿠폰',coupon],ops:['공지와 운영',ops],guild:['연맹',guild],log:['기록과 설정',logs]},MAIN=['home','users','gift','talk'],MORE=['coupon','ops','guild','log'];
+function nav(){const at=S.v==='user'?'users':S.v,one=(v,c)=>h('button',{type:'button',class:[c,v===at?'on':''].join(' '),'aria-current':v===at?'page':null,onclick:()=>go(v)},v==='talk'?[h('span',{class:'only-m'},'신고'),h('span',{class:'wi'},VIEW.talk[0])]:VIEW[v][0],v==='talk'&&S.rep?h('b',{class:'n'},S.rep>99?'99+':S.rep):null);
+ put($('nav'),h('div',{class:'brand'},'강호무쌍 관리'),MAIN.map(v=>one(v)),MORE.map(v=>one(v,'wide')),h('button',{type:'button',class:'only-m '+(MORE.includes(at)?'on':''),onclick:async()=>{const v=await modal(done=>h('div',{class:'menu'},MORE.map(v=>h('button',{type:'button',class:v===at?'on':'',onclick:()=>done(v)},VIEW[v][0])),h('button',{type:'button',onclick:()=>done('')},'닫기')),1);if(v)go(v)}},'더보기'))}
+function go(v,arg,mode){
+ if(S.v==='users'&&S.ul)S.ul.y=scrollY;
+ S.v=v;S.arg=arg;const st={v,arg};if(mode==='replace')history.replaceState(st,'');else if(mode!=='back')history.pushState(st,'');
+ nav();const box=h('div');put($('#app>header'),v==='user'&&h('button',{type:'button',class:'text',onclick:()=>history.back()},'뒤로'),h('h1',null,VIEW[v][0]),h('button',{type:'button',class:'text',onclick:()=>{if(v==='users'&&S.ul)S.ul.list=null;go(v,arg,'replace')}},'새로 보기'));put($('main'),box);scrollTo(0,0);VIEW[v][1](box,arg,mode==='back')}
+addEventListener('popstate',e=>{document.querySelectorAll('dialog').forEach(d=>d.close());if(tok&&e.state&&VIEW[e.state.v])go(e.state.v,e.state.arg,'back')});
+// 불러와서 그린다. 안 되면 다시 해 보기 단추
+async function load(box,get,draw){put(box,h('p',{class:'sub'},'불러오는 중'));let r;try{r=await get()}catch(e){if(e.c!=='auth')put(box,h('p',{class:'err',role:'alert'},why(e.c)),h('p',null,btn('다시 해 보기',()=>load(box,get,draw))));if(!(e instanceof Bad))console.error(e);return}draw(r)}
+const sec=(t,...k)=>h('section',{class:'sec'},t&&h('h2',null,t),k);
+const none=t=>h('p',{class:'sub'},t);
+async function stats(){const r=await call('stats');S.cfg=r.cfg;S.rep=r.reports;nav();return r}
+
+// 1 현황
+const evOn=e=>e&&(e.gold>1||e.qi>1)&&(!e.until||e.until>=day());
+const evText=e=>[e.gold>1&&'강호무쌍 금전 '+e.gold+'배',e.qi>1&&'비무록 공력 '+e.qi+'배'].filter(Boolean).join(', ')+(e.until?' ('+e.until+'까지)':'');
+function bars(l,name){const m=Math.max(1,...l.map(x=>x[1]));return h('ul',{class:'bars','aria-label':name},l.map(([k,n])=>h('li',{title:k+' '+num(n)+'명'},h('span',{class:'k'},k),h('span',null,n>0&&h('i',{style:'width:'+Math.max(1.5,n/m*100)+'%'})),h('span',{class:'v'},num(n)))))}
+function home(box){load(box,stats,r=>{
+ const c=r.cfg||{},mb=r.size/1048576,pc=mb/5,st=new Map(r.stages.map(x=>[x.b,x.n])),top=Math.max(0,...st.keys()),sl=[];for(let b=0;b<=top;b+=20)sl.push([b+'~'+(b+19),st.get(b)||0]);
+ const row=(k,v)=>h('div',null,h('dt',null,k),h('dd',null,num(v)));
+ put(box,h('section',{class:'sec'},c.maint?.on&&h('div',{class:'warn row'},h('span',{class:'grow'},'점검 중입니다. 유저가 온라인 기능을 쓸 수 없습니다.'),h('button',{type:'button',onclick:()=>go('ops')},'보기')),evOn(c.event)&&h('p',{class:'warn'},'이벤트 중: '+evText(c.event)),
+   h('p',{class:'now'},'지금 접속',h('strong',null,num(r.on5)),'명',h('span',{class:'sub'},'(최근 5분)')),
+   h('dl',{class:'nums'},row('전체 유저',r.users),row('오늘 접속',r.day),row('이번 주',r.week),row('연맹',r.guilds),row('하루 대화',r.chat),row('하루 비무',r.duels)),
+   h('div',{class:'row'},h('span',{class:'grow'},r.reports?'안 본 신고가 '+num(r.reports)+'건 있습니다.':'안 본 신고가 없습니다.'),r.reports?h('button',{type:'button',class:'main',onclick:()=>{S.seg='rep';go('talk')}},'신고 보기'):null)),
+  h('div',{class:'cols'},sec('최근 14일 가입',bars([...r.new].reverse().map(x=>[+x.d.slice(5,7)+'월 '+ +x.d.slice(8,10)+'일',x.n]),'최근 14일 가입')),
+   h('div',{class:'sec',style:'gap:28px'},h('div',{class:'stack'},h('h2',null,'비무록 단계별 유저'),r.users?bars(sl,'단계별 유저'):none('아직 유저가 없습니다.')),
+   h('div',{class:'stack'},h('h2',null,'저장 공간'),h('p',null,'500MB 가운데 '+mb.toFixed(1)+'MB ('+pc.toFixed(1)+'%)'),h('div',{class:'meter'},h('i',{style:'width:'+Math.min(100,Math.max(1,pc))+'%'+(pc>80?';background:var(--red)':'')})),pc>80&&h('p',{class:'err'},'공간이 얼마 남지 않았습니다.')))))})}
+
+// 2 유저
+const tags=u=>[u.banned&&tag('차단','r'),(u.muted||u.muted_until&&new Date(u.muted_until)>new Date())&&tag('대화 막힘','g'),u.hide&&tag('순위 숨김'),u.adm&&tag('운영자','j')];
+function userRow(u,f){return h('li',{class:'p'},h('button',{type:'button',class:'pick',onclick:f},h('span',{class:'nm'},u.nick),tags(u),h('br'),h('span',{class:'sub'},'단계 '+num(u.stage)+', 전투력 '+big(u.power)+', '+ago(u.ago)+(u.guild?', '+u.guild:''))))}
+function users(box,_,back){
+ if(!back||!S.ul)S.ul={q:S.ul?.list===null?S.ul.q:'',sort:S.ul?.sort||'seen',list:null,more:false,y:0};const u=S.ul;let seq=0;
+ const q=h('input',{type:'search',value:u.q,placeholder:'별호나 번호','aria-label':'별호나 번호로 찾기',enterkeyhint:'search',autocomplete:'off'}),so=h('select',{'aria-label':'정렬',onchange:()=>{u.sort=so.value;get()}},[['seen','최근 접속 순'],['new','새로 가입한 순'],['stage','단계 높은 순'],['ban','차단과 대화 막힘 먼저']].map(x=>h('option',{value:x[0]},x[1])));so.value=u.sort;
+ const ul=h('ul',{class:'list'}),inf=h('div'),more=btn('더 보기',()=>get(1));
+ const draw=()=>{put(ul,u.list.map(x=>userRow(x,()=>go('user',x.uid))));put(inf,!u.list.length&&none(u.q?'찾는 유저가 없습니다.':'아직 유저가 없습니다.'));more.hidden=!u.more};
+ async function get(add){const n=++seq,from=add?u.list.length:0;if(!add){u.q=q.value.trim();put(inf,none('불러오는 중'));more.hidden=true}
+  try{const r=await call('users',{q:u.q,sort:u.sort,from});if(n!==seq)return;const has=new Set(add?u.list.map(x=>x.uid):[]);u.list=add?u.list.concat(r.list.filter(x=>!has.has(x.uid))):r.list;u.more=r.list.length===50;draw()}catch(e){if(n!==seq)return;oops(e);if(!add&&e.c!=='auth')put(inf,h('p',{class:'err'},why(e.c)))}}
+ more.hidden=true;
+ put(box,h('div',{class:'stack'},form(()=>get(),h('div',{class:'row'},h('div',{class:'grow'},q),send('찾기'))),so,inf,ul,more));
+ if(u.list){draw();scrollTo(0,u.y||0)}else get()}
+const MUTE=[[1,'1시간'],[24,'하루'],[168,'7일']];
+function user(box,uid){
+ let memoDraft=null;
+ const again=async()=>draw(await call('user',{uid})),set=async(p,m)=>{await call('user_set',{uid,...p});toast(m);await again()};
+ function draw(r){
+  const u=r.user,s=r.save,w=s||{},it=S.ul?.list?.find(x=>x.uid===uid),mu=u.muted_until&&new Date(u.muted_until)>new Date();if(it)Object.assign(it,{nick:u.nick,banned:u.banned,hide:u.hide,adm:u.adm,muted:!!mu});
+  const line=(k,v)=>h('div',null,h('dt',null,k),h('dd',{style:'font-size:16px;text-align:right'},v));
+  const memo=h('textarea',{maxlength:'300',placeholder:'운영자만 봅니다','aria-label':'메모',oninput:()=>memoDraft=memo.value});memo.value=memoDraft??u.memo;
+  const nick=h('input',{type:'text',value:u.nick,maxlength:'10',autocomplete:'off','aria-label':'새 별호'});
+  put(box,h('div',{class:'stack',style:'padding-bottom:18px'},h('div',null,h('span',{class:'nm',style:'font-size:24px'},u.nick),tags(u)),
+    h('div',{class:'row'},h('span',null,'번호 ',h('span',{class:'code',style:'font-size:18px'},u.code)),btn('복사',()=>copy(u.code))),
+    h('div',null,h('button',{type:'button',class:'main',onclick:()=>{S.to={uid,nick:u.nick};go('gift')}},'선물 보내기'))),
+   h('div',{class:'cols'},h('div',null,
+    sec('정보',h('dl',{class:'nums one'},line('비무록 단계',num(u.stage)),line('전투력',big(u.power)),line('비무록 시련의 탑',num(u.tower)+'층'),line('강호무쌍 무극탑',num(u.abyss)+'층'),line('비무 점수',num(u.rating)+' ('+num(u.win)+'승 '+num(u.lose)+'패)'),line('연맹',u.guild||'없음'),line('신고당한 수',num(r.reports)+'번'),line('쓰는 판',u.ver||'모름'),line('가입',when(u.created)),line('마지막 접속',when(u.seen)))),
+    sec('편성',Array.isArray(u.team)&&u.team.length?h('ul',null,u.team.map(t=>h('li',null,HN[t?.id]||String(t?.id??'모름'),EL[t?.el]&&h('span',{class:'sub'},', '+EL[t.el]+' 기운')))):none('편성 기록이 없습니다.')),
+    sec('저장',s?[h('p',null,when(w.at)+'에 저장함, '+bytes(w.size)),h('p',null,'옥 '+(w.jade?num(w.jade):'모름')+', 강호무쌍 금전 '+(w.gold?big(w.gold):'모름')),w.prev_at?[h('p',{class:'sub'},'앞 저장: '+when(w.prev_at)),h('div',null,btn('앞 저장으로 되돌리기',async()=>{if(await ask('저장을 되돌릴까요?',[u.nick+'의 저장을 '+when(w.prev_at)+' 것으로 바꿉니다.','그 뒤에 얻은 것은 사라집니다. 한 번 더 누르면 지금 저장으로 돌아옵니다.','유저가 게임을 다시 켜면 어느 저장을 쓸지 고르게 됩니다. 서버에 있는 저장을 받으라고 알려 주세요.'],'되돌리기',1)){await call('save_back',{uid});toast('앞 저장으로 되돌렸습니다.');await again()}},'red'))]:none('되돌릴 앞 저장이 없습니다.')]:none('서버에 저장한 것이 없습니다.')),
+    sec('옮기기 번호',h('p',{class:'sub'},'기기를 바꾼 유저에게 주는 번호입니다. 이 번호를 넣은 기기가 이 계정을 갖습니다.'),h('div',null,btn('번호 만들기',async()=>{if(!await ask('옮기기 번호를 만들까요?',[u.nick+'의 계정을 옮길 번호를 만듭니다. 7일 동안 한 번 쓸 수 있습니다.','앞서 만든 번호는 못 쓰게 됩니다. 꼭 본인인지 확인하고 주세요.'],'만들기'))return;const c=(await call('move',{uid})).code,t=c.replace(/(.{4})(?=.)/g,'$1-');await modal(done=>h('div',{class:'stack'},h('h2',null,'옮기기 번호'),h('p',{class:'code'},t),h('p',null,'닫으면 다시 볼 수 없습니다.'),h('div',{class:'two'},btn('복사',()=>copy(t),'main'),h('button',{type:'button',onclick:()=>done()},'닫기'))))})))),
+   h('div',null,
+    sec('메모',form(async()=>{const v=memo.value;await call('user_set',{uid,memo:v});memoDraft=null;toast('메모를 저장했습니다.');await again()},memo,h('div',null,send('메모 저장',' ')))),
+    sec('별호 바꾸기',form(async()=>{const n=nick.value.trim();if(n===u.nick)return toast('지금과 같은 별호입니다.',1);if(!/^[가-힣A-Za-z0-9]{2,10}$/.test(n))return toast(why('nick_bad'),1);await set({nick:n},'별호를 바꿨습니다.')},h('div',{class:'row'},h('div',{class:'grow'},nick),send('바꾸기',' ')))),
+    sec('대화 막기',h('p',null,mu?when(u.muted_until)+'까지 막혀 있습니다.':'지금은 말할 수 있습니다.'),h('div',{class:'row'},MUTE.map(m=>btn(m[1],()=>set({mute:m[0]},m[1]+' 동안 대화를 막았습니다.'))),mu&&btn('풀기',()=>set({mute:0},'대화 막기를 풀었습니다.'),'on'))),
+    sec('순위와 표시',h('p',{class:'sub'},'순위에서 숨기면 순위표에 나오지 않습니다. 운영자로 표시하면 순위와 비무에서 빠집니다. 게임 안에서 운영자 기능을 쓴 기기는 표시를 떼어도 저절로 다시 붙습니다.'),h('div',{class:'row'},btn(u.hide?'순위에 다시 보이기':'순위에서 숨기기',()=>set({hide:!u.hide},u.hide?'순위에 다시 보입니다.':'순위에서 숨겼습니다.')),btn(u.adm?'운영자 표시 떼기':'운영자로 표시',()=>set({adm:!u.adm},u.adm?'운영자 표시를 뗐습니다.':'운영자로 표시했습니다.')))),
+    sec('차단',u.banned?[h('p',null,'차단된 유저입니다.'),h('div',null,btn('차단 풀기',()=>set({banned:false},'차단을 풀었습니다.')))]:[h('p',{class:'sub'},'대화, 비무, 순위 같은 온라인 기능을 모두 막습니다.'),h('div',null,btn('차단하기',async()=>{if(await ask(u.nick+'을(를) 차단할까요?',['이 유저는 대화, 비무, 순위, 연맹, 서버 저장, 선물 받기를 모두 못 하게 됩니다.','나중에 다시 풀 수 있습니다.'],'차단하기',1))await set({banned:true},'차단했습니다.')},'red'))]))),
+   h('div',{class:'cols',style:'border-top:1px solid var(--line);padding-top:20px'},sec('최근 대화',r.chat.length?h('ul',{class:'list'},r.chat.map(c=>talkRow(c,c.pub?'':'연맹 대화'))):none('대화가 없습니다.')),
+    sec('최근 선물',r.mail.length?h('ul',{class:'list'},r.mail.map(m=>h('li',null,h('div',null,h('span',{class:'nm'},m.title),tag(m.got?'받음':'안 받음',m.got?'j':'')),h('div',null,items(m.items)),h('div',{class:'sub'},when(m.at))))):none('이 유저에게만 보낸 선물이 없습니다.'))))}
+ load(box,()=>call('user',{uid}),draw)}
+// 대화 한 줄(가리기 단추까지)
+function talkRow(c,extra,head){const li=h('li');const draw=()=>put(li,head,h('p',{class:'say'+(c.hid?' hid':'')},c.body),h('div',{class:'row'},h('span',{class:'sub grow'},[extra,when(c.at),c.hid&&'가렸음'].filter(Boolean).join(', ')),btn(c.hid?'다시 보이기':'가리기',async()=>{await call('chat_hide',{id:c.id,hid:!c.hid});c.hid=!c.hid;toast(c.hid?'가렸습니다. 유저에게 보이지 않습니다.':'다시 보입니다.');draw()})));draw();return li}
+
+// 물건 고르기
+function picker(){
+ const box=h('div',{class:'stack'}),rows=[],addB=h('button',{type:'button',onclick:()=>row()},'물건 더하기'),wrap=h('div',{class:'stack',role:'group','aria-label':'물건'},h('span',{style:'font-weight:600'},'물건'),box,h('div',null,addB));
+ function row(){if(rows.length>=12)return;
+  const k=h('select',{'aria-label':'물건 종류'},KIND.map(x=>h('option',{value:x[0]},x[1]))),he=h('select',{class:'w','aria-label':'영웅 고르기',hidden:true}),n=h('input',{type:'text',inputmode:'numeric',value:'100','aria-label':'개수',maxlength:'17',autocomplete:'off'}),say=h('small',{class:'w'});
+  const tell=()=>{const v=int(n.value);say.textContent=v===null||v<1?'개수를 숫자로 넣으세요.':v>1e12?'1조까지 넣을 수 있습니다.':v>=1e4?read(v)+'개':'';say.className='w'+(v===null||v<1||v>1e12?' err':'');say.hidden=!say.textContent};
+  const kind=()=>{const v=k.value,s=v==='hero'||v==='shard';he.hidden=!s;if(s){const old=he.value;put(he,[6,5,4,3].map(g=>{const l=HEROES.filter(x=>x[3]===g&&!(v==='shard'&&NOSHARD.includes(x[0])));return l.length?h('optgroup',{label:TIER[g]},l.map(x=>h('option',{value:x[0]},HN[x[0]]))):null}));if([...he.options].some(o=>o.value===old))he.value=old}n.value=v==='hero'?'1':v==='shard'?'10':n.value;tell()};
+  k.onchange=kind;n.oninput=tell;
+  const me={get:()=>[he.hidden?k.value:k.value+':'+he.value,int(n.value)]},el=h('div',{class:'item'},k,h('button',{type:'button','aria-label':'이 물건 빼기',onclick:()=>{rows.splice(rows.indexOf(me),1);el.remove();addB.hidden=false}},'빼기'),he,h('div',{class:'w'},n),say);
+  rows.push(me);box.append(el);addB.hidden=rows.length>=12;tell()}
+ row();
+ // 같은 물건은 하나로 합친다. 잘못된 값이면 null
+ return {el:wrap,reset(){rows.length=0;put(box);row()},get(){const o=new Map();for(const r of rows){const [k,n]=r.get();if(n===null||n<1||n>1e12)return null;o.set(k,(o.get(k)||0)+n)}const l=[...o];return l.some(x=>x[1]>1e12)?null:l}}}
+const nIn=(v,max)=>h('input',{type:'text',inputmode:'numeric',value:v,maxlength:String(max||4),autocomplete:'off'});
+
+// 3 선물
+function gift(box){
+ let to=S.to,all=false;S.to=null;const P=picker(),ti=h('input',{type:'text',maxlength:'30',autocomplete:'off'}),bo=h('textarea',{maxlength:'300'}),da=nIn('30',3),late=h('input',{type:'checkbox'}),lateL=h('label',{class:'ck'},late,'새로 가입하는 사람도 받기'),pickBox=h('div',{class:'stack'}),list=h('div');
+ const seg=h('div',{class:'seg'});
+ function drawTo(){
+  put(seg,[[false,'한 명에게'],[true,'모두에게']].map(x=>h('button',{type:'button',class:all===x[0]?'on':'','aria-pressed':String(all===x[0]),onclick:()=>{all=x[0];drawTo()}},x[1])));lateL.hidden=!all;pickBox.hidden=all;if(all)return;
+  if(to)return put(pickBox,h('div',{class:'row'},h('span',{class:'grow'},'받는 이: ',h('span',{class:'nm'},to.nick)),h('button',{type:'button',onclick:()=>{to=null;drawTo()}},'바꾸기')));
+  const q=h('input',{type:'search',placeholder:'별호나 번호','aria-label':'받는 이 찾기',autocomplete:'off',enterkeyhint:'search',onkeydown:e=>{if(e.key==='Enter'){e.preventDefault();if(!e.isComposing)b.click()}}}),res=h('ul',{class:'list'}),
+   b=btn('찾기',async()=>{if(!q.value.trim())return toast('별호나 번호를 넣으세요.',1);const l=(await call('users',{q:q.value.trim(),sort:'seen',from:0})).list;put(res,l.length?l.slice(0,10).map(u=>userRow(u,()=>{to={uid:u.uid,nick:u.nick};drawTo()})):h('li',{class:'sub'},'찾는 유저가 없습니다.'),l.length>10&&h('li',{class:'sub'},'더 있습니다. 별호를 더 길게 넣으세요.'))});
+  put(pickBox,h('div',{class:'row'},h('div',{class:'grow'},q),b),res)}
+ drawTo();
+ const f=form(async()=>{
+  const it=P.get(),d=int(da.value),t=ti.value.trim();if(!all&&!to)return toast('받는 이를 고르세요.',1);if(!t)return toast(why('title'),1),ti.focus();if(!it)return toast(why('items'),1);if(d===null||d<1||d>365)return toast('기한은 1일에서 365일까지입니다.',1);
+  const p={title:t,body:bo.value.trim(),items:it,days:d},toAll=all;
+  if(toAll){const n=(await stats()).users;p.all=true;p.late=late.checked;if(!await ask('모두에게 보낼까요?',['유저 '+num(n)+'명 모두가 받습니다.'+(p.late?' 앞으로 가입하는 사람도 기한 안이면 받습니다.':''),'제목: '+t,'물건: '+items(it),'기한: '+d+'일','받은 물건은 거둘 수 없습니다.'],'모두에게 보내기',1))return}
+  else{p.uid=to.uid;if(!it.length&&!await ask('글만 보낼까요?',['물건이 없습니다. '+to.nick+'에게 글만 보냅니다.'],'보내기'))return}
+  await call('mail',p);toast(toAll?'모두에게 보냈습니다.':to.nick+'에게 보냈습니다.');ti.value=bo.value='';late.checked=false;P.reset();get()},
+  seg,pickBox,field('제목',ti,'30자까지'),field('글',bo,'300자까지. 비워도 됩니다.'),P.el,field('기한 (며칠 동안 받을 수 있나)',da),lateL,send('보내기'));
+ const get=()=>load(list,()=>call('mails'),r=>put(list,r.list.length?h('ul',{class:'list'},r.list.map(m=>h('li',null,h('div',null,h('span',{class:'nm'},m.title),tag(m.live?'보내는 중':'끝남',m.live?'j':'')),h('div',null,items(m.items)),h('div',{class:'sub'},m.who+'에게, '+num(m.got)+'명 받음'),h('div',{class:'sub'},when(m.at)+' ~ '+when(m.until)),m.live&&h('div',null,btn('멈추기',async()=>{if(await ask('이 선물을 멈출까요?',['제목: '+m.title,'아직 받지 않은 사람은 받을 수 없게 됩니다. 이미 받은 것은 그대로입니다.','멈춘 선물은 다시 켤 수 없습니다.'],'멈추기',1)){await call('mail_stop',{id:m.id});toast('멈췄습니다.');get()}}))))):none('보낸 선물이 없습니다.')));
+ put(box,h('div',{class:'cols'},sec('선물 보내기',f),sec('보낸 선물',list)));get()}
+
+// 4 쿠폰
+function coupon(box){
+ const P=picker(),co=h('input',{type:'text',maxlength:'30',autocomplete:'off',autocapitalize:'characters',spellcheck:'false'}),mx=nIn('0',10),da=nIn('0',4),me=h('input',{type:'text',maxlength:'100',autocomplete:'off'}),out=h('div'),list=h('div');
+ const f=form(async()=>{
+  const c=co.value.replace(/\s/g,'').toUpperCase(),it=P.get(),m=int(mx.value||'0'),d=int(da.value||'0');if(c&&!/^[가-힣A-Z0-9]{2,20}$/.test(c))return toast(why('code'),1);if(!it)return toast(why('items'),1);if(!it.length)return toast('물건을 하나 이상 넣으세요.',1);if(m===null||m>1e9)return toast('쓸 수 있는 사람 수를 숫자로 넣으세요. 10억까지입니다.',1);if(d===null||d>3650)return toast('기한은 3650일까지입니다.',1);
+  const r=await call('coupon',{code:c,items:it,max:m,days:d,memo:me.value.trim()});put(out,h('div',{class:'warn row',style:'border-color:var(--jade);background:var(--up)'},h('span',{class:'grow'},'만든 쿠폰 ',h('span',{class:'code'},r.code)),btn('복사',()=>copy(r.code))));toast('쿠폰을 만들었습니다.');co.value=me.value='';mx.value=da.value='0';P.reset();get()},
+  field('쿠폰 번호',co,'비우면 저절로 만듭니다.'),P.el,h('div',{class:'two'},field('몇 명까지',mx,'0은 끝없이'),field('며칠 동안',da,'0은 끝없이')),field('메모',me,'운영자만 봅니다.'),send('쿠폰 만들기'),out);
+ const get=()=>load(list,()=>call('coupons'),r=>put(list,r.list.length?h('ul',{class:'list'},r.list.map(c=>{const old=c.until&&new Date(c.until)<=new Date(),full=c.maxn>0&&c.used>=c.maxn;return h('li',null,h('div',null,h('span',{class:'code'},c.code),!c.live?tag('꺼짐','r'):old?tag('기한 지남'):full?tag('다 씀'):tag('켜짐','j')),h('div',null,items(c.items)),h('div',{class:'sub'},num(c.used)+'명 씀, '+(c.maxn?num(c.maxn)+'명까지':'사람 수 끝없이')+', '+(c.until?when(c.until)+'까지':'기한 끝없이')),c.memo&&h('div',{class:'sub'},'메모: '+c.memo),h('div',{class:'row'},btn('번호 복사',()=>copy(c.code)),btn(c.live?'끄기':'켜기',async()=>{await call('coupon_set',{code:c.code,live:!c.live});toast(c.live?'껐습니다. 이제 쓸 수 없습니다.':'켰습니다.');await get()})))})):none('만든 쿠폰이 없습니다.')));
+ put(box,h('div',{class:'cols'},sec('쿠폰 만들기',f),sec('쿠폰 목록',list)));get()}
+
+// 5 공지와 운영
+function ops(box){load(box,stats,r=>{
+ const c=r.cfg||{},M=c.maint||{on:false,msg:''},E=c.event||{gold:1,qi:1,msg:'',until:''};
+ const save=async(k,v,m)=>{await call('cfg',{k,v});S.cfg={...S.cfg,[k]:v};toast(m)},fold=(t,state,k,open)=>h('details',{open},h('summary',null,h('h2',null,t),state),k);
+ // 공지
+ let N=(Array.isArray(c.notice)?c.notice:[]).map(x=>({t:String(x?.t??''),b:String(x?.b??''),at:String(x?.at??'')}));const nb=h('ul',{class:'list'}),nt=h('span',{class:'sub'}),nd=h('p',{class:'warn',hidden:true},'아직 저장하지 않았습니다. 아래 공지 저장을 눌러야 유저에게 보입니다.'),dirty=()=>nd.hidden=false;
+ const addN=h('button',{type:'button',onclick:()=>{N.unshift({t:'',b:'',at:day()});dirty();drawN();nb.querySelector('input').focus()}},'새 공지 쓰기');
+ function drawN(){nt.textContent=N.length+'개';addN.hidden=N.length>=10;put(nb,N.length?N.map((x,i)=>{const I=(k,e)=>{e.value=x[k];e.addEventListener('input',()=>{x[k]=e.value;dirty()});return e};return h('li',null,field('제목',I('t',h('input',{type:'text',maxlength:'40',autocomplete:'off'}))),field('글',I('b',h('textarea',{maxlength:'1000'}))),field('날짜',I('at',h('input',{type:'date'}))),h('div',{class:'row'},i>0&&h('button',{type:'button',onclick:()=>{[N[i-1],N[i]]=[N[i],N[i-1]];dirty();drawN()}},'위로'),h('button',{type:'button',onclick:()=>{N.splice(i,1);dirty();drawN()}},'지우기')))}):h('li',{class:'sub'},'공지가 없습니다.'))}
+ drawN();
+ const fN=form(async()=>{for(const x of N){if(!x.t.trim())return toast('제목이 빈 공지가 있습니다.',1);if(!/^\d{4}-\d\d-\d\d$/.test(x.at))return toast('날짜가 빈 공지가 있습니다.',1)}await save('notice',N.map(x=>({t:x.t.trim(),b:x.b.trim(),at:x.at})),'공지를 저장했습니다.');nd.hidden=true},h('p',{class:'sub'},'10개까지 쓸 수 있습니다. 위에 있는 것이 먼저 나옵니다.'),h('div',null,addN),nb,nd,send('공지 저장'));
+ // 점검
+ const mt=h('span'),mm=h('textarea',{maxlength:'200',placeholder:'예: 오후 3시까지 점검합니다'}),mb=h('div',{class:'row'});mm.value=M.msg||'';
+ const drawM=()=>{put(mt,tag(M.on?'점검 중':'꺼짐',M.on?'r':''));put(mb,M.on?[btn('점검 끝내기',async()=>{await save('maint',{on:false,msg:mm.value.trim()},'점검을 끝냈습니다.');M.on=false;drawM()},'main'),btn('안내 글 고치기',()=>save('maint',{on:true,msg:mm.value.trim()},'안내 글을 고쳤습니다.'))]:btn('점검 켜기',async()=>{const v=mm.value.trim();if(!await ask('점검을 켤까요?',['지금 하던 사람까지 모든 유저가 순위, 비무, 대화, 연맹, 서버 저장, 선물 같은 온라인 기능을 못 쓰게 됩니다. 점검을 끝낼 때까지 이어집니다.',v?'보일 글: '+v:'안내 글이 비어 있습니다.'],'점검 켜기',1))return;await save('maint',{on:true,msg:v},'점검을 켰습니다.');M.on=true;drawM()},'red'))};drawM();
+ // 이벤트
+ const et=h('span',{class:'sub'}),dec=v=>h('input',{type:'text',inputmode:'decimal',value:String(v??1),maxlength:'4',autocomplete:'off'}),eg=dec(E.gold),eq=dec(E.qi),em=h('input',{type:'text',maxlength:'60',value:E.msg||'',autocomplete:'off'}),eu=h('input',{type:'date',value:E.until||''}),drawE=e=>et.textContent=evOn(e)?'하는 중':e.gold>1||e.qi>1?'끝남':'없음';drawE(E);
+ const fE=form(async()=>{const g=Number(eg.value),q=Number(eq.value);if(![g,q].every(x=>x>=1&&x<=10))return toast('배율은 1에서 10까지입니다.',1);if(eu.validity.badInput)return toast('날짜를 다시 고르세요.',1);if(eu.value&&eu.value<day()&&(g>1||q>1))return toast('끝나는 날이 이미 지났습니다.',1);const v={gold:g,qi:q,msg:em.value.trim(),until:eu.value};await save('event',v,g>1||q>1?'이벤트를 저장했습니다.':'이벤트를 껐습니다.');drawE(v)},h('p',{class:'sub'},'1은 평소와 같습니다. 둘 다 1이면 이벤트가 없습니다.'),h('div',{class:'two'},field('강호무쌍 금전',eg,'1~10배'),field('비무록 공력',eq,'1~10배')),field('안내 글',em),field('끝나는 날',eu,'비우면 끌 때까지 이어집니다.'),h('div',{class:'row'},send('이벤트 저장'),h('button',{type:'button',onclick:()=>eu.value=''},'날짜 비우기')));
+ // 최소 버전
+ const vt=h('span',{class:'sub'}),vi=nIn(String(c.minver||0),6);let mv=c.minver||0;const drawV=()=>vt.textContent=mv?mv+'부터':'제한 없음';drawV();
+ const fV=form(async()=>{const v=int(vi.value);if(v===null)return toast('숫자로 넣으세요.',1);if(v===mv)return toast('지금과 같은 값입니다.',1);if(v>0&&!await ask('최소 버전을 '+v+'(으)로 할까요?',[v+'보다 낮은 판을 쓰는 유저에게 새로 받으라는 안내가 뜹니다.',v>NOWVER&&'지금 판은 '+NOWVER+'입니다. '+v+' 판이 아직 나오지 않았다면 모든 유저가 안내를 보고도 새로 받을 것이 없습니다.'],'바꾸기',v>NOWVER))return;await save('minver',v,'최소 버전을 바꿨습니다.');mv=v;drawV()},h('p',{class:'sub'},'이보다 낮은 판에는 새로 받으라는 안내가 뜹니다. 지금 판은 '+NOWVER+'이고, 0은 제한이 없습니다.'),field('최소 버전',vi),send('최소 버전 저장'));
+ // 막을 말
+ const bt=h('span',{class:'sub'}),bi=h('textarea',{style:'min-height:180px',autocapitalize:'off',spellcheck:'false'}),B=Array.isArray(c.bad)?c.bad.map(String):[];bi.value=B.join('\n');bt.textContent=B.length+'개';
+ const fB=form(async()=>{const l=[...new Set(bi.value.split('\n').map(x=>x.trim()).filter(Boolean))],one=l.filter(x=>[...x].length<2);if(one.length&&!await ask('한 글자 말이 있습니다',['"'+one.join(', ')+'"이(가) 들어간 모든 대화와 별호가 걸립니다.'],'그대로 저장',1))return;await save('bad',l,'막을 말을 저장했습니다.');bi.value=l.join('\n');bt.textContent=l.length+'개'},h('p',{class:'sub'},'한 줄에 하나씩 씁니다. 대화에서는 별표로 가려지고 별호에는 쓸 수 없습니다.'),field('막을 말',bi),send('막을 말 저장'));
+ put(box,h('div',{style:'max-width:680px'},fold('공지',nt,fN),fold('점검',mt,h('div',{class:'stack'},h('p',{class:'sub'},'켜면 모든 유저의 온라인 기능이 멈춥니다.'),field('유저에게 보일 글',mm),mb),M.on),fold('이벤트',et,fE),fold('최소 버전',vt,fV),fold('막을 말',bt,fB)))})}
+
+// 6 대화와 신고
+function talk(box){
+ const seg=h('div',{class:'seg'}),b=h('div');put(box,h('div',{class:'stack'},seg,b));
+ const draw=()=>{put(seg,[['rep','신고'],['all','전체 대화']].map(x=>h('button',{type:'button',class:S.seg===x[0]?'on':'','aria-pressed':String(S.seg===x[0]),onclick:()=>{S.seg=x[0];draw()}},x[1])));const n=h('div');put(b,n);S.seg==='rep'?reps(n):chats(n)};draw()}
+const muteAsk=async(uid,nick)=>{const v=await modal(done=>h('div',{class:'stack'},h('h2',null,(nick||'이 유저')+'의 대화 막기'),h('p',null,'얼마 동안 막을까요?'),h('div',{class:'menu'},MUTE.map(m=>h('button',{type:'button',onclick:()=>done(m)},m[1])),h('button',{type:'button',onclick:()=>done()},'그만두기'))));if(!v)return false;await call('user_set',{uid,mute:v[0]});toast(v[1]+' 동안 대화를 막았습니다.');return true};
+function reps(box){load(box,async()=>{const [r,c]=await Promise.all([call('reports'),call('chat')]);return [r.list,new Map(c.list.map(x=>[x.id,x.hid]))]},([l,hid])=>{
+ const cnt=()=>{const n=l.filter(x=>!x.done).length;S.rep=l.length<100?n:Math.max(S.rep,n);nav()};cnt();
+ put(box,l.length?h('ul',{class:'list'},l.map(x=>{const li=h('li');let hd=hid.get(x.chat)===true;const draw=()=>put(li,h('div',null,h('span',{class:'nm'},x.target||'없는 유저'),x.done?tag('처리함'):tag('안 봄','g')),h('p',{class:'say'+(hd?' hid':'')},x.body),h('div',{class:'sub'},(x.by_nick||'떠난 유저')+'이(가) 신고, '+when(x.at)+', 모두 '+num(x.total)+'번 신고당함'),
+   h('div',{class:'row'},!x.done&&btn('처리함',async()=>{await call('report_done',{id:x.id});x.done=true;toast('처리했습니다.');draw();cnt()},'main'),x.chat!=null&&btn(hd?'다시 보이기':'가리기',async()=>{await call('chat_hide',{id:x.chat,hid:!hd});hd=!hd;toast(hd?'가렸습니다. 유저에게 보이지 않습니다.':'다시 보입니다.');draw()}),x.uid&&btn('대화 막기',()=>muteAsk(x.uid,x.target)),x.uid&&h('button',{type:'button',onclick:()=>go('user',x.uid)},'유저 보기')));draw();return li})):none('들어온 신고가 없습니다.'))})}
+function chats(box){
+ const q=h('input',{type:'search',placeholder:'별호나 말','aria-label':'대화 찾기',autocomplete:'off',enterkeyhint:'search'}),out=h('div');let seq=0;
+ const get=()=>{const n=++seq,b=h('div');put(out,b);return load(b,()=>call('chat',{q:q.value.trim()}),r=>{if(n===seq)put(b,r.list.length?[h('ul',{class:'list'},r.list.map(c=>talkRow(c,c.guild===''?'':c.guild?'연맹 '+c.guild:'없어진 연맹',h('div',{class:'row'},h('span',{class:'nm grow'},c.nick),btn('대화 막기',()=>muteAsk(c.uid,c.nick)),h('button',{type:'button',onclick:()=>go('user',c.uid)},'유저 보기'))))),r.list.length===100&&none('최근 100개까지만 보입니다. 더 앞은 찾기로 보세요.')]:none('대화가 없습니다.'))})};
+ put(box,h('div',{class:'stack'},form(get,h('div',{class:'row'},h('div',{class:'grow'},q),send('찾기'))),none('연맹 대화는 신고된 것만 보입니다.'),out));get()}
+
+// 7 연맹
+function guild(box){const get=()=>load(box,()=>call('guilds'),r=>put(box,r.list.length?h('ul',{class:'list'},r.list.map(g=>h('li',null,h('div',{class:'nm'},g.name),h('div',null,'맹주 '+(g.lead||'없음')+', '+num(g.n)+'명, 공헌 '+num(g.pt)),g.intro&&h('div',{class:'sub'},'소개: '+g.intro),g.notice&&h('div',{class:'sub'},'공지: '+g.notice),h('div',{class:'sub'},when(g.created)+'에 만듦'),h('div',null,btn('연맹 없애기',async()=>{if(await ask(g.name+' 연맹을 없앨까요?',['연맹원 '+num(g.n)+'명이 모두 연맹에서 나오고, 각자의 공헌은 0이 됩니다.','연맹 대화도 모두 지워집니다. 되돌릴 수 없습니다.'],'없애기',1)){await call('guild_del',{id:g.id});toast('연맹을 없앴습니다.');get()}},'red'))))):none('아직 연맹이 없습니다.')));get()}
+
+// 8 기록과 설정
+const CFGN={maint:'점검',minver:'최소 버전',notice:'공지',bad:'막을 말',event:'이벤트'};
+function logText(a){const p=a.p||{};switch(a.op){
+ case 'login':return ['들어옴'];case 'setup':return ['처음 설정'];case 'pw':return ['비밀번호 바꿈'];
+ case 'user_set':{const o=[];if('banned' in p)o.push(p.banned?'차단':'차단 풀기');if('mute' in p)o.push(p.mute?'대화 막기 '+((MUTE.find(m=>m[0]===p.mute)||[])[1]||p.mute+'시간'):'대화 막기 풀기');if('hide' in p)o.push(p.hide?'순위에서 숨김':'순위에 다시 보임');if('adm' in p)o.push(p.adm?'운영자로 표시':'운영자 표시 뗌');if('nick' in p)o.push('별호 바꿈: '+p.nick);if('memo' in p)o.push('메모: '+(p.memo||'지움'));return ['유저 고침',o.join(', ')]}
+ case 'save_back':return ['저장 되돌림'];case 'move':return ['옮기기 번호 만듦'];
+ case 'mail':return [p.all?'모두에게 선물':'한 명에게 선물',p.title+', '+items(p.items)+', '+p.days+'일'+(p.late?', 새로 가입하는 사람도':'')];case 'mail_stop':return ['선물 멈춤',p.id+'번 선물'];
+ case 'coupon':return ['쿠폰 만듦',(p.code||'저절로 만든 번호')+', '+items(p.items)];case 'coupon_set':return [p.live?'쿠폰 켬':'쿠폰 끔',p.code];
+ case 'cfg':{const v=p.v;return [(CFGN[p.k]||p.k)+' 바꿈',p.k==='maint'?(v.on?'켬':'끔')+(v.msg?', '+v.msg:''):p.k==='event'?(evText(v)||'없음'):p.k==='minver'?String(v):Array.isArray(v)?v.length+'개':'']}
+ case 'chat_hide':return [p.hid===false?'대화 다시 보임':'대화 가림',p.id+'번 대화'];case 'report_done':return ['신고 처리함',p.id+'번 신고'];case 'guild_del':return ['연맹 없앰'];default:return [a.op,JSON.stringify(p)]}}
+function logs(box){
+ const o=pwIn('current-password','password'),a=pwIn('new-password','new-password'),b=pwIn('new-password','new-password2'),er=h('p',{class:'err',role:'alert'}),list=h('div');
+ const f=form(async()=>{const x=!o.value?'지금 비밀번호를 넣으세요.':pwErr(a.value,b.value);er.textContent=x;if(x)return;
+  try{await call('pw',{old:o.value,pw:a.value})}catch(e){if(e.c==='auth'){await call('log');er.textContent='지금 비밀번호가 다릅니다.';return}if(e.c==='netw'){er.textContent='답을 받지 못했습니다. 다시 들어갈 때 새 비밀번호를 먼저 넣어 보세요.';return}er.textContent=why(e.c);return}
+  keep('');gate('비밀번호를 바꿨습니다. 새 비밀번호로 들어오세요.')},who(),field('지금 비밀번호',o),field('새 비밀번호',a,'10자 이상'),field('새 비밀번호 한 번 더',b),er,h('p',{class:'sub'},'바꾸면 모든 기기에서 나가집니다.'),send('비밀번호 바꾸기'));
+ put(box,h('div',{class:'cols'},h('div',{class:'sec'},h('h2',null,'나가기'),h('p',{class:'sub'},'한 번에 한 기기만 들어올 수 있고, 12시간이 지나면 저절로 나가집니다.'),h('div',null,btn('나가기',async()=>{let m='나갔습니다.';try{await call('logout')}catch(e){if(e.c!=='auth')m='이 기기에서는 나갔지만 서버에 알리지 못했습니다.'}keep('');gate(m)})),h('details',{style:'margin-top:8px'},h('summary',null,h('h2',null,'비밀번호 바꾸기')),f)),sec('기록',list)));
+ load(list,()=>call('log'),r=>put(list,r.list.length?h('ul',{class:'list'},r.list.map(x=>{const [t,d]=logText(x);return h('li',null,h('div',{class:'row'},h('span',{class:'nm grow'},t),x.p?.uid&&h('button',{type:'button',onclick:()=>go('user',x.p.uid)},'유저 보기')),d&&h('div',null,d),h('div',{class:'sub'},when(x.at)))})):none('기록이 없습니다.')))}
+
+$('#test').hidden=API===REAL;try{tok=sessionStorage.getItem(TKEY)||''}catch(e){}
+tok?enter(tok):gate();
+</script>
+</body>
+</html>
