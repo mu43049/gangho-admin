@@ -1,0 +1,1044 @@
+강호무쌍 캐릭터 그림 출처
+새로 그린 그림은 없다. 아래 에셋을 층으로 겹치고, 색을 바꾸고, 프레임을 다시 늘어놓았다.
+
+[사람 캐릭터] Universal LPC Spritesheet Character Generator
+저장소: https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator
+여러 라이선스로 나온 층은 아래 적은 라이선스를 골라 쓴다.
+
+- Bracers (arms_bracers) : b_tiger, brute, cheol
+    작가: Matthew Krohn (makrohn),Johannes Sjölund (wulax),JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+- Bauldron (bauldron) : brute, e_chief
+    작가: Nila122,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/more-lpc-clothes-and-hair
+- Medium Beard (beards_medium) : bandit, raider, spear
+    작가: ElizaWy
+    라이선스: OGA-BY 3.0
+    주소: https://github.com/ElizaWy/LPC/tree/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Trimmed Beard (beards_trimmed) : pirate
+    작가: ElizaWy
+    라이선스: OGA-BY 3.0
+    주소: https://github.com/ElizaWy/LPC/tree/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Winter Beard (beards_winter) : b_tiger, brute, e_captain, e_chief, shaman
+    작가: bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-santa
+- Obi (belt_obi) : b_witch, baek, cultist, dang, e_coldsword, ghost, jiangshi, monk, seol, shaman
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Obi Knot Left (belt_obi_knot_left) : dang, seol
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Obi Knot Right (belt_obi_knot_right) : b_witch, baek
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Sash (belt_sash) : archer, b_demon, b_dragon, b_sand, b_tiger, bandit, blackblade, brute, cheol, e_captain, e_chief, e_general, e_guardian, harpoon, pirate, raider
+    작가: bluecarrot16,Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/more-lpc-clothes-and-hair,https://opengameart.org/content/lpc-pirates
+- Body Color (body) : archer, b_demon, b_dragon, b_sand, b_tiger, b_witch, baek, bandit, blackblade, brute, cheol, cultist, dang, e_captain, e_chief, e_coldsword, e_general, e_guardian, ghost, harpoon, jiangshi, monk, pirate, raider, seol, shaman, spear
+    작가: Benjamin K. Smith (BenCreating),bluecarrot16,TheraHedwig,Evert,MuffinElZangano,Durrani,Pierre Vigier (pvigier),ElizaWy,Matthew Krohn (makrohn),Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-ladies,https://opengameart.org/content/lpc-7-womens-shirts,https://opengameart.org/content/lpc-jump-expanded,https://opengameart.org/content/lpc-be-seated,https://opengameart.org/content/lpc-revised-character-basics,https://gitlab.com/vagabondgame/lpc-characters,https://opengameart.org/content/lpc-male-jumping-animation-by-durrani,https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle
+    작가: bluecarrot16,JaidynReiman,Benjamin K. Smith (BenCreating),Evert,Eliza Wyatt (ElizaWy),TheraHedwig,MuffinElZangano,Durrani,Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-male-jumping-animation-by-durrani,https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle,https://opengameart.org/content/lpc-revised-character-basics,https://opengameart.org/content/lpc-be-seated,https://opengameart.org/content/lpc-runcycle-for-male-muscular-and-pregnant-character-bases-with-modular-heads,https://opengameart.org/content/lpc-jump-expanded,https://opengameart.org/content/lpc-character-bases
+- Solid (cape_solid) : b_demon, e_captain, e_coldsword, e_guardian
+    작가: bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/lpc-roman-armor,http://opengameart.org/content/lpc-clothing-updates
+    작가: Nila122,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/lpc-roman-armor
+- Tattered (cape_tattered) : b_dragon, b_sand, b_tiger, b_witch, blackblade, e_chief, e_general
+    작가: Nila122,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/lpc-roman-armor
+- Kimono (dress_kimono) : b_witch, baek, cultist, e_coldsword, ghost, jiangshi, monk, seol, shaman
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Sleeves (dress_kimono_longsleeve) : dang, jiangshi
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Sleeves Trim (dress_kimono_longsleeve_trim) : dang, jiangshi
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Oversized Sleeves (dress_kimono_oversize) : b_witch, baek, cultist, e_coldsword, ghost, monk, seol, shaman
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Oversized Sleeves Trim (dress_kimono_oversize_trim) : b_witch, baek, cultist, e_coldsword, monk, seol, shaman
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Split Kimono (dress_kimono_split) : dang
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Split Kimono Trim (dress_kimono_split_trim) : dang
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Trim (dress_kimono_trim) : b_witch, baek, cultist, e_coldsword, jiangshi, monk, seol, shaman
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Thick Eyebrows (eyebrows_thick) : archer, b_demon, b_sand, b_tiger, b_witch, baek, bandit, blackblade, brute, cheol, cultist, dang, e_captain, e_chief, e_coldsword, e_guardian, harpoon, monk, pirate, raider, seol, shaman, spear
+    작가: ElizaWy
+    라이선스: OGA-BY 3.0
+    주소: https://github.com/ElizaWy/LPC/tree/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Plain Mask (facial_mask_plain) : b_sand, blackblade, cultist, e_coldsword, e_guardian
+    작가: Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-masks,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Armour (feet_armour) : b_demon, e_general, e_guardian, spear
+    작가: Matthew Krohn (makrohn),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+- Basic Boots (feet_boots_basic) : b_witch, baek, blackblade, cultist, e_coldsword, jiangshi, seol
+    작가: JaidynReiman,bluecarrot16,Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-expanded-socks-shoes
+- Folded Rim Boots (feet_boots_fold) : archer
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+- Rimmed Boots (feet_boots_rim) : b_tiger, brute, e_chief
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+- Sandals (feet_sandals) : harpoon, monk, pirate, shaman
+    작가: Nila122,JaidynReiman,Matthew Krohn (makrohn),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-roman-armor,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+- Basic Shoes (feet_shoes_basic) : b_dragon, bandit, cheol, dang, e_captain, raider
+    작가: JaidynReiman,Joe White,Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+    작가: JaidynReiman,bluecarrot16,Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+- Braid (hair_braid) : jiangshi
+    작가: Nila122,ElizaWy
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/3-hairs-for-lpc,https://opengameart.org/content/lpc-hair
+- Buzzcut (hair_buzzcut) : cheol
+    작가: ElizaWy
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-hair
+- Half up (hair_half_up) : seol
+    작가: ElizaWy
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-hair
+- High ponytail (hair_high_ponytail) : blackblade, e_guardian
+    작가: JaidynReiman,ElizaWy,bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-hair,https://opengameart.org/content/lpc-expanded-hair
+- Long tied (hair_long_tied) : dang
+    작가: JaidynReiman,thecilekli,bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-long-tied-hair-with-12-colors,https://opengameart.org/content/lpc-hair,https://opengameart.org/content/lpc-expanded-hair
+- Plain (hair_plain) : bandit, e_captain, pirate
+    작가: JaidynReiman,Manuel Riecke (MrBeast),Joe White
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/ponytail-and-plain-hairstyles,https://opengameart.org/content/lpc-expanded-hair
+- Ponytail2 (hair_ponytail2) : archer
+    작가: JaidynReiman,Manuel Riecke (MrBeast),Joe White
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/ponytail-and-plain-hairstyles,https://opengameart.org/content/lpc-expanded-hair
+- Relm w/Ponytail (hair_relm_ponytail) : baek, e_coldsword
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-relm-hair-xlong-ponytail,https://opengameart.org/content/lpc-expanded-xlong-hair
+- Short Topknot (hair_topknot_short) : brute, harpoon
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles,https://github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles
+- Xlong (hair_xlong) : b_demon, b_witch, ghost, seol
+    작가: JaidynReiman,Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-expanded-xlong-hair
+- Upward Horns (hat_accessory_horns_upward) : b_demon
+    작가: bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-helmets,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Plumage (hat_accessory_plumage) : b_witch, e_general, spear
+    작가: ElizaWy
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-realistic-helmet-pack,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Bandana (hat_bandana) : bandit
+    작가: Matthew Krohn (makrohn),JaidynReiman,Marcel van de Steeg (MadMarcel),JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle,https://github.com/makrohn/Universal-LPC-spritesheet/commit/f50007cb47c235d8896cafae7a613f0b6a9a09a8?short_path=02b86d4#diff-02b86d45789a3e3e8e79519c7d17d15c9e6ecc9b4ddecb1bcd8dfbbaef430b75,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Tied Headband (hat_headband_tied) : archer, baek, harpoon
+    작가: Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-lizard-headgear,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Barbarian (hat_helmet_barbarian) : e_chief
+    작가: bluecarrot16,JaidynReiman,Napsio (Vitruvian Studio)
+    라이선스: CC-BY 3.0
+    주소: https://opengameart.org/content/lpc-helmets,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Kettle helm (hat_helmet_kettle) : e_captain, e_general, jiangshi, pirate
+    작가: Johannes Sjölund (wulax),JaidynReiman,Napsio (Vitruvian Studio)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Nasal helm (hat_helmet_nasal) : spear
+    작가: bluecarrot16
+    라이선스: CC-BY 3.0
+    주소: https://opengameart.org/content/lpc-helmets,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Hood (hat_hood_cloth) : b_tiger, cultist, shaman
+    작가: Johannes Sjölund (wulax),JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Hijab (hat_hood_hijab) : b_sand, raider
+    작가: thecilekli
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-hijab,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Cat Ears (head_ears_cat) : b_tiger
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites
+- Fin (head_fins_fin) : b_dragon
+    작가: bluecarrot16,Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-lizard-headgear,http://opengameart.org/content/lpc-clothing-updates
+- Backwards Horns (head_horns_backwards) : b_dragon
+    작가: Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-lizard-headgear
+- Human Female (heads_human_female) : b_witch, dang, seol
+    작가: bluecarrot16,Benjamin K. Smith (BenCreating),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/,https://opengameart.org/content/lpc-character-bases
+- Human Female Small (heads_human_female_small) : ghost
+    작가: ElizaWy,Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: 
+- Human Male (heads_human_male) : b_demon, b_sand, b_tiger, bandit, blackblade, brute, cheol, e_captain, e_chief, e_guardian, pirate, raider, spear
+    작가: bluecarrot16,Benjamin K. Smith (BenCreating),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-character-bases
+- Human Male Elderly (heads_human_male_elderly) : monk, shaman
+    작가: Benjamin K. Smith (BenCreating),Eliza Wyatt (ElizaWy),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-revised-elders,https://opengameart.org/content/lpc-character-bases
+- Human Male Gaunt (heads_human_male_gaunt) : archer, cultist, e_coldsword, e_general, harpoon, jiangshi
+    작가: Stephen Challener (Redshrike),bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-folk
+- Human Male Small (heads_human_male_small) : baek
+    작가: ElizaWy,Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: 
+- Lizard male (heads_lizard_male) : b_dragon
+    작가: bluecarrot16,Benjamin K. Smith (BenCreating),Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/drakes-and-lizardfolk,https://opengameart.org/content/lpc-character-bases
+- Armour (legs_armour) : e_general, e_guardian, spear
+    작가: bluecarrot16,JaidynReiman,Michael Whitlock (bigbeargames),Matthew Krohn (makrohn),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+- Leggings (legs_leggings) : dang
+    작가: bluecarrot16,ElizaWy,JaidynReiman,Mandi Paugh,William.Thompsonj,Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: http://opengameart.org/content/sara-wizard,https://opengameart.org/content/lpc-sara,https://opengameart.org/content/lpc-expanded-pants
+- Pantaloons (legs_pantaloons) : b_dragon, b_tiger, bandit, brute, cheol, e_captain, e_chief, raider
+    작가: Nila122,JaidynReiman,Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-pirates,https://opengameart.org/content/more-lpc-clothes-and-hair,https://opengameart.org/content/lpc-expanded-pants
+- Pants (legs_pants) : archer, b_demon, baek, blackblade, harpoon
+    작가: bluecarrot16,JaidynReiman,ElizaWy,Joe White,Matthew Krohn (makrohn),Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-pants
+    작가: bluecarrot16,JaidynReiman,ElizaWy,Matthew Krohn (makrohn),Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-pants
+- Shorts (legs_shorts) : pirate
+    작가: JaidynReiman,ElizaWy,Bluecarrot16,Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-pants
+- Belle skirt (legs_skirt_belle) : b_witch, seol
+    작가: bluecarrot16,Matthew Krohn (makrohn),Lanea Zimmerman (Sharm)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-dress-in-combat-poses,http://opengameart.org/content/lpc-clothing-updates
+- Legion skirt (legs_skirts_legion) : spear
+    작가: bluecarrot16,Nila122,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-roman-armor,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-armour
+- Plain skirt (legs_skirts_plain) : archer, b_demon, b_dragon, b_sand, b_tiger, blackblade, brute, cheol, e_captain, e_chief, e_general, e_guardian
+    작가: bluecarrot16,Pierre Vigier (pvigier),Johannes Sjölund (wulax),Ahmad3366,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+- Cape Clip (neck_capeclip) : b_demon, e_captain, e_coldsword, e_guardian
+    작가: bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,http://opengameart.org/content/lpc-clothing-updates
+- Cape Tie (neck_capetie) : b_witch, blackblade, spear
+    작가: bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more
+- Cravat (neck_cravat) : jiangshi
+    작가: bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-pirates
+- Large Beaded Necklace (neck_necklace_beaded_large) : b_sand, cheol, monk, shaman
+    작가: bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-jewelry
+- Quiver (quiver) : archer
+    작가: Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+- Epaulets (shoulders_epaulets) : e_guardian
+    작가: bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-pirates
+- Legion (shoulders_legion) : b_demon
+    작가: Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-roman-armor
+- Mantal (shoulders_mantal) : b_demon, b_sand, b_tiger, cheol, e_chief, e_guardian, monk, seol
+    작가: bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-pirates
+- Pauldrons (shoulders_pauldrons) : b_dragon, e_general
+    작가: Matthew Krohn (makrohn),Johannes Sjölund (wulax),bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates
+- Cat Tail (tail_cat) : b_tiger
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites
+- Lizard tail (tail_lizard) : b_dragon
+    작가: Nila122,bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/drakes-and-lizardfolk
+- Leather (torso_armour_leather) : b_tiger, bandit, e_chief
+    작가: Johannes Sjölund (wulax),bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-armor
+- Legion (torso_armour_legion) : b_dragon, e_captain, e_general, spear
+    작가: Napsio (Vitruvian Studio),JaidynReiman,bluecarrot16,Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-roman-armor
+- Plate (torso_armour_plate) : b_demon, e_guardian
+    작가: Napsio (Vitruvian Studio),JaidynReiman,bluecarrot16,Michael Whitlock (bigbeargames),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women
+- Bandages (torso_bandages) : b_sand
+    작가: Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-bandages
+- Longsleeve 2 (torso_clothes_longsleeve2) : archer, b_demon, b_dragon, blackblade, cheol, e_captain, e_chief, e_general, e_guardian, harpoon, raider, spear
+    작가: ElizaWy,JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-revised-character-basics,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+- Shortsleeve (torso_clothes_shortsleeve) : bandit
+    작가: bluecarrot16,ElizaWy,JaidynReiman,Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,http://opengameart.org/content/lpc-revised-character-basics,http://opengameart.org/content/lpc-clothing-updates,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+- Original Sleeveless (torso_clothes_sleeveless1) : pirate
+    작가: bluecarrot16,ElizaWy,JaidynReiman,Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,http://opengameart.org/content/lpc-revised-character-basics,http://opengameart.org/content/lpc-clothing-updates,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+- Mace (weapon_blunt_mace) : brute, e_chief
+    작가: Johannes Sjölund (wulax),bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-extended-weapon-animations
+- Crystal (weapon_magic_crystal) : b_witch
+    작가: bluecarrot16
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-more-weapons
+- Diamond staff (weapon_magic_diamond) : harpoon, spear
+    작가: bluecarrot16
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-more-weapons
+- Loop staff (weapon_magic_loop) : monk
+    작가: bluecarrot16
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-more-weapons
+- S staff (weapon_magic_s) : b_sand, shaman
+    작가: LordNeo,Michael Whitlock (bigbeargames),bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/staff-64-x64,https://opengameart.org/content/lpc-magic-staff
+- Normal (weapon_ranged_bow_normal) : archer
+    작가: Johannes Sjölund (wulax),Pierre Vigier (pvigier)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-walk-animations-for-bows
+- Arming Sword (weapon_sword_arming) : baek, blackblade, cultist, e_coldsword
+    작가: ElizaWy; walk and down by JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://github.com/ElizaWy/LPC/tree/main/Characters/Props/Sword%2001%20-%20Arming%20Sword,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Dagger (weapon_sword_dagger) : dang
+    작가: bluecarrot16,Johannes Sjölund (wulax),Matthew Krohn (makrohn)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-extended-weapon-animations
+- Longsword (weapon_sword_longsword) : b_demon, e_general, e_guardian
+    작가: Johannes Sjölund (wulax),bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-extended-weapon-animations
+- Longsword alt (weapon_sword_longsword_alt) : b_dragon, e_captain
+    작가: Pierre Vigier and DCSS artists (see https://github.com/crawl/tiles/blob/master/ARTISTS.md)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-dcss-swords
+- Scimitar (weapon_sword_scimitar) : b_tiger, bandit, pirate, raider
+    작가: Pierre Vigier and DCSS artists (see https://github.com/crawl/tiles/blob/master/ARTISTS.md)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-dcss-swords
+
+[짐승과 요괴]
+- boar
+    작가: Admurin (Monster Pack Bovine)
+    라이선스: CC-BY 4.0
+    주소: https://opengameart.org/content/monster-pack-bovine-0 (사본: github.com/fred1878/DefenseGame)
+- crab
+    작가: Pixel-boy, AAA (Ninja Adventure, DemonCyclop)
+    라이선스: CC0
+    주소: https://pixel-boy.itch.io/ninja-adventure-asset-pack
+- wolf
+    작가: Stephen "Redshrike" Challener, William.Thompsonj ([LPC] Wolf Animation)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-wolf-animation (사본: github.com/lixiao189/EvoClash)
+- icespirit
+    작가: Pixel-boy, AAA (Ninja Adventure, GiantSpirit)
+    라이선스: CC0
+    주소: https://pixel-boy.itch.io/ninja-adventure-asset-pack
+- yeti
+    작가: Stephen "Redshrike" Challener, William.Thompsonj ([LPC] Golem)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-golem (사본: github.com/lixiao189/EvoClash)
+- scorpion
+    작가: Pixel-boy (Superpowers prehistoric-platformer, insect-1)
+    라이선스: CC0
+    주소: https://github.com/sparklinlabs/superpowers-asset-packs
+- bat
+    작가: Calciumtrice (Animated Rat and Bat)
+    라이선스: CC-BY 3.0
+    주소: https://opengameart.org/content/animated-rat-and-bat (사본: github.com/Cetus024/Edunet)
+
+라이선스 전문
+  CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+  CC-BY 3.0 https://creativecommons.org/licenses/by/3.0/
+  CC-BY 4.0 https://creativecommons.org/licenses/by/4.0/
+  OGA-BY 3.0 https://static.opengameart.org/OGA-BY-3.0.txt
+
+[2.0 캐릭터] (새 영웅 5, 인연 6, 숨은 강자 5. 합성 방식은 위와 같고 아래 층을 쓴다. Universal LPC)
+- Basket (backpack_basket) : merchant
+    작가: bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-more-backpacks
+- Ore (backpack_contents_ore) : merchant
+    작가: bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-more-backpacks
+- Handlebar Mustache (beards_handlebar) : merchant
+    작가: ElizaWy
+    라이선스: OGA-BY 3.0
+    주소: https://github.com/ElizaWy/LPC/tree/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Medium Beard (beards_medium) : boatman, h_ape, h_king, hermit
+    작가: ElizaWy
+    라이선스: OGA-BY 3.0
+    주소: https://github.com/ElizaWy/LPC/tree/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Winter Beard (beards_winter) : h_shadow, h_sword, master
+    작가: bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-santa
+- Obi (belt_obi) : geum, h_shadow, h_sword, hermit, maid, master, plum, ryeong, yeon
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Obi Knot Left (belt_obi_knot_left) : geum, yeon
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Obi Knot Right (belt_obi_knot_right) : h_sword, plum
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Sash (belt_sash) : boatman, h_ape, hwa, merchant, mok
+    작가: bluecarrot16,Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/more-lpc-clothes-and-hair,https://opengameart.org/content/lpc-pirates
+- Body Color (body) : boatman, geum, h_ape, h_king, h_shadow, h_sword, hermit, hwa, maid, master, merchant, mok, plum, ryeong, yeon
+    작가: bluecarrot16,JaidynReiman,Benjamin K. Smith (BenCreating),Evert,Eliza Wyatt (ElizaWy),TheraHedwig,MuffinElZangano,Durrani,Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-male-jumping-animation-by-durrani,https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle,https://opengameart.org/content/lpc-revised-character-basics,https://opengameart.org/content/lpc-be-seated,https://opengameart.org/content/lpc-runcycle-for-male-muscular-and-pregnant-character-bases-with-modular-heads,https://opengameart.org/content/lpc-jump-expanded,https://opengameart.org/content/lpc-character-bases
+    작가: Benjamin K. Smith (BenCreating),bluecarrot16,TheraHedwig,Evert,MuffinElZangano,Durrani,Pierre Vigier (pvigier),ElizaWy,Matthew Krohn (makrohn),Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-ladies,https://opengameart.org/content/lpc-7-womens-shirts,https://opengameart.org/content/lpc-jump-expanded,https://opengameart.org/content/lpc-be-seated,https://opengameart.org/content/lpc-revised-character-basics,https://gitlab.com/vagabondgame/lpc-characters,https://opengameart.org/content/lpc-male-jumping-animation-by-durrani,https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle
+- Solid (cape_solid) : h_king, ryeong
+    작가: bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/lpc-roman-armor,http://opengameart.org/content/lpc-clothing-updates
+    작가: Nila122,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/lpc-roman-armor
+- Tattered (cape_tattered) : h_shadow, hermit, mok, yeon
+    작가: Nila122,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/lpc-roman-armor
+- Kimono (dress_kimono) : geum, h_shadow, h_sword, hermit, maid, master, plum, ryeong
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Sleeves (dress_kimono_longsleeve) : yeon
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Sleeves Trim (dress_kimono_longsleeve_trim) : yeon
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Oversized Sleeves (dress_kimono_oversize) : geum, h_shadow, h_sword, hermit, maid, master, plum, ryeong
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Oversized Sleeves Trim (dress_kimono_oversize_trim) : geum, h_shadow, h_sword, hermit, maid, master, plum, ryeong
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Split Kimono (dress_kimono_split) : yeon
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Split Kimono Trim (dress_kimono_split_trim) : yeon
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Trim (dress_kimono_trim) : geum, h_shadow, h_sword, hermit, maid, master, plum, ryeong
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Thick Eyebrows (eyebrows_thick) : boatman, geum, hermit, hwa, maid, merchant, mok, plum, ryeong, yeon
+    작가: ElizaWy
+    라이선스: OGA-BY 3.0
+    주소: https://github.com/ElizaWy/LPC/tree/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Plain Mask (facial_mask_plain) : h_king, yeon
+    작가: Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-masks,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Armour (feet_armour) : h_king
+    작가: Matthew Krohn (makrohn),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+- Basic Boots (feet_boots_basic) : h_sword, ryeong, yeon
+    작가: JaidynReiman,bluecarrot16,Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-expanded-socks-shoes
+- Folded Rim Boots (feet_boots_fold) : merchant
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+- Rimmed Boots (feet_boots_rim) : hwa
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+- Sandals (feet_sandals) : boatman, hermit, mok
+    작가: Nila122,JaidynReiman,Matthew Krohn (makrohn),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-roman-armor,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+- Basic Shoes (feet_shoes_basic) : geum, h_shadow, maid, master, plum
+    작가: JaidynReiman,Joe White,Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+- Bangs bun (hair_bangs_bun) : maid, plum
+    작가: ElizaWy,bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-hair,https://github.com/ElizaWy/LPC/blob/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Bob (hair_bob) : yeon
+    작가: ElizaWy,bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-hair,https://github.com/ElizaWy/LPC/blob/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Halfmessy (hair_halfmessy) : mok
+    작가: Nila122,bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/more-lpc-clothes-and-hair,https://opengameart.org/content/lpc-hair
+- Long messy (hair_long_messy) : hermit, hwa
+    작가: Mandi Paugh,bluecarrot16
+    라이선스: CC-BY 3.0
+    주소: https://opengameart.org/content/puck-overland,https://opengameart.org/content/lpc-hair
+- Natural (hair_natural) : h_ape
+    작가: ElizaWy,bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-hair,https://github.com/ElizaWy/LPC/blob/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Plain (hair_plain) : boatman
+    작가: JaidynReiman,Manuel Riecke (MrBeast),Joe White
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/ponytail-and-plain-hairstyles,https://opengameart.org/content/lpc-expanded-hair
+- Long Topknot (hair_topknot_long) : h_shadow, master
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles,https://github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles
+- Short Topknot (hair_topknot_short) : merchant
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles,https://github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles
+- Xlong (hair_xlong) : geum, h_king, h_sword
+    작가: JaidynReiman,Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-expanded-xlong-hair
+- XLong Wavy (hair_xlong_wavy) : ryeong
+    작가: JaidynReiman,Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-expanded-xlong-hair
+- High Bun (hairext_high_bun) : geum
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-expanded-xlong-hair
+- Long Topknot (hairext_topknot_long) : h_sword
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles
+- Short Topknot (hairext_topknot_short) : h_king
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles
+- Bandana (hat_bandana) : merchant
+    작가: Matthew Krohn (makrohn),JaidynReiman,Marcel van de Steeg (MadMarcel),JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle,https://github.com/makrohn/Universal-LPC-spritesheet/commit/f50007cb47c235d8896cafae7a613f0b6a9a09a8?short_path=02b86d4#diff-02b86d45789a3e3e8e79519c7d17d15c9e6ecc9b4ddecb1bcd8dfbbaef430b75,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Thick Headband (hat_headband_thick) : h_king
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-relm-hair-xlong-ponytail,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Tied Headband (hat_headband_tied) : mok
+    작가: Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-lizard-headgear,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Kettle helm (hat_helmet_kettle) : boatman, hermit
+    작가: Johannes Sjölund (wulax),JaidynReiman,Napsio (Vitruvian Studio)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Curled Horns (head_horns_curled) : ryeong
+    작가: Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-lizard-headgear
+- Human Female (heads_human_female) : geum, hwa, ryeong, yeon
+    작가: bluecarrot16,Benjamin K. Smith (BenCreating),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/,https://opengameart.org/content/lpc-character-bases
+- Human Female Small (heads_human_female_small) : maid, plum
+    작가: ElizaWy,Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: 
+- Human Male (heads_human_male) : boatman, merchant, mok
+    작가: bluecarrot16,Benjamin K. Smith (BenCreating),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-character-bases
+- Human Male Elderly (heads_human_male_elderly) : h_shadow, h_sword, master
+    작가: Benjamin K. Smith (BenCreating),Eliza Wyatt (ElizaWy),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-revised-elders,https://opengameart.org/content/lpc-character-bases
+- Human Male Gaunt (heads_human_male_gaunt) : h_king, hermit
+    작가: Stephen Challener (Redshrike),bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-folk
+- Troll (heads_troll) : h_ape
+    작가: bluecarrot16,AntumDeluge,Tuomo Untinen (reemax)
+    라이선스: CC-BY 3.0
+    주소: https://opengameart.org/content/musclemanogreminotaur,https://opengameart.org/content/trolls-0,https://opengameart.org/content/lpc-folk
+- Armour (legs_armour) : h_king
+    작가: bluecarrot16,JaidynReiman,Michael Whitlock (bigbeargames),Matthew Krohn (makrohn),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+- Leggings (legs_leggings) : yeon
+    작가: bluecarrot16,ElizaWy,JaidynReiman,Mandi Paugh,William.Thompsonj,Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: http://opengameart.org/content/sara-wizard,https://opengameart.org/content/lpc-sara,https://opengameart.org/content/lpc-expanded-pants
+- Pants (legs_pants) : hwa, merchant, mok
+    작가: bluecarrot16,JaidynReiman,ElizaWy,Matthew Krohn (makrohn),Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-pants
+    작가: bluecarrot16,JaidynReiman,ElizaWy,Joe White,Matthew Krohn (makrohn),Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-pants
+- Shorts (legs_shorts) : boatman
+    작가: JaidynReiman,ElizaWy,Bluecarrot16,Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-pants
+- Belle skirt (legs_skirt_belle) : geum, maid, plum, ryeong
+    작가: bluecarrot16,Matthew Krohn (makrohn),Lanea Zimmerman (Sharm)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-dress-in-combat-poses,http://opengameart.org/content/lpc-clothing-updates
+- Plain skirt (legs_skirts_plain) : h_king, merchant, mok
+    작가: bluecarrot16,Pierre Vigier (pvigier),Johannes Sjölund (wulax),Ahmad3366,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+- Slit skirt (legs_skirts_slit) : hwa
+    작가: Nila122,ElizaWy,bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-clothes-and-hair,http://opengameart.org/content/lpc-clothing-updates
+- Cape Clip (neck_capeclip) : h_king
+    작가: bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,http://opengameart.org/content/lpc-clothing-updates
+- Cape Tie (neck_capetie) : mok
+    작가: bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more
+- Legion (shoulders_legion) : h_king
+    작가: Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-roman-armor
+- Mantal (shoulders_mantal) : h_ape
+    작가: bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-pirates
+- Cat Tail (tail_cat) : h_ape
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites
+- Apron half (torso_aprons_apron_half) : maid
+    작가: ElizaWy,bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: http://opengameart.org/content/lpc-clothing-updates
+- Leather (torso_armour_leather) : hwa
+    작가: Michael Whitlock (bigbeargames),Matthew Krohn (makrohn),Johannes Sjölund (wulax),bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women,https://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-armor
+- Plate (torso_armour_plate) : h_king
+    작가: Napsio (Vitruvian Studio),JaidynReiman,bluecarrot16,Michael Whitlock (bigbeargames),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women
+- Longsleeve 2 (torso_clothes_longsleeve2) : h_king, hwa, merchant, mok
+    작가: ElizaWy,JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-revised-character-basics,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+- Shortsleeve (torso_clothes_shortsleeve) : boatman
+    작가: bluecarrot16,ElizaWy,JaidynReiman,Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,http://opengameart.org/content/lpc-revised-character-basics,http://opengameart.org/content/lpc-clothing-updates,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+- Club (weapon_blunt_club) : h_ape
+    작가: bluecarrot16
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-more-weapons
+- Gnarled staff (weapon_magic_gnarled) : h_ape, master
+    작가: bluecarrot16
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-more-weapons
+- Simple staff (weapon_magic_simple) : boatman, mok
+    작가: bluecarrot16,Dr. Jamgo
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-simple-staff
+- Arming Sword (weapon_sword_arming) : h_shadow
+    작가: ElizaWy; walk and down by JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://github.com/ElizaWy/LPC/tree/main/Characters/Props/Sword%2001%20-%20Arming%20Sword,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Dagger (weapon_sword_dagger) : yeon
+    작가: bluecarrot16,Johannes Sjölund (wulax),Matthew Krohn (makrohn)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-extended-weapon-animations
+- Longsword (weapon_sword_longsword) : h_sword, hwa
+    작가: Johannes Sjölund (wulax),bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-extended-weapon-animations
+- Longsword alt (weapon_sword_longsword_alt) : h_king
+    작가: Pierre Vigier and DCSS artists (see https://github.com/crawl/tiles/blob/master/ARTISTS.md)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-dcss-swords
+- h_turtle
+    작가: Pixel-boy (Superpowers prehistoric-platformer, turtle)
+    라이선스: CC0
+    주소: https://github.com/sparklinlabs/superpowers-asset-packs
+
+[1.0 전설 영웅 열 명] cheongun dojin jerin choyeong heukmyo hahu yohui gwimyeon aran seolmu (기본과 _awk, 얼굴)
+새로 그린 그림은 없다. 자르기, 겹치기, 색조, 크기, 돌리기만 했다. 만든 것은 tools/chars_leg.py, chars_leg_cast.py, chars_leg_base.py (1.0 정식판)
+
+소품과 뒤 배경의 출처
+- 나무 검, 큰 칼의 날과 자루, 깃털(백우선, 깃 머리꾸미개, 등 뒤 깃), 단검, 번개 창 자루, 은침, 피리 대, 버섯, 붉은 옥
+    작가: 7Soul1 (Henrique Lazarini), 496 pixel art icons for medieval/fantasy RPG
+    라이선스: CC0
+    주소: https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg
+- 닻, 쇠사슬 고리, 얼음 방패, 약초와 잎
+    작가: Pixel-boy (Superpowers asset packs, rpg-battle-system item)
+    라이선스: CC0
+    주소: https://github.com/sparklinlabs/superpowers-asset-packs
+- 나뭇잎 조각, 구슬
+    작가: Pixel-boy, AAA (Ninja Adventure)
+    라이선스: CC0
+    주소: https://pixel-boy.itch.io/ninja-adventure-asset-pack
+- 번개 불꽃, 별빛, 안개
+    작가: Kenney (Particle Pack)
+    라이선스: CC0
+    주소: https://kenney.nl
+- 불꽃 부채와 얼음 조각
+    한설아(hanseol)의 부채와 수정 재료를 그대로 가져와 색을 바꾸었다. 출처는 tools/licenses_v8_myth.txt
+- 각성 배경의 팔괘(icon_trigram), 꽃바람(icon_bloom), 덩굴(icon_vine), 물결(icon_ult_2_seol)
+    게임 자체 아이콘
+- 각성 배경의 goldburst bell_evo bloodmoon crow x_peony ember abyssface iceseal
+    게임에 이미 있는 이펙트 시트. 출처는 LICENSES_fx.txt, tools/licenses_v7.txt, tools/licenses_v8_myth.txt와 같다
+
+몸, 옷, 머리, 모자 층 (Universal LPC)
+- Armour (arms_armour) : seolmu
+    작가: Michael Whitlock (bigbeargames),Matthew Krohn (makrohn),Johannes Sjölund (wulax),bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates
+- Bracers (arms_bracers) : aran, dojin, hahu, heukmyo
+    작가: Matthew Krohn (makrohn),Johannes Sjölund (wulax),JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+- Medium Beard (beards_medium) : dojin, hahu
+    작가: ElizaWy
+    라이선스: OGA-BY 3.0
+    주소: https://github.com/ElizaWy/LPC/tree/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Trimmed Beard (beards_trimmed) : cheongun
+    작가: ElizaWy
+    라이선스: OGA-BY 3.0
+    주소: https://github.com/ElizaWy/LPC/tree/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Winter Beard (beards_winter) : seolmu
+    작가: bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-santa
+- Obi (belt_obi) : cheongun, choyeong, dojin, gwimyeon, hahu, heukmyo, jerin, seolmu, yohui
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Obi Knot Left (belt_obi_knot_left) : cheongun, choyeong, heukmyo, yohui
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Body Color (body) : aran, cheongun, choyeong, dojin, gwimyeon, hahu, heukmyo, jerin, seolmu, yohui
+    작가: Benjamin K. Smith (BenCreating),bluecarrot16,TheraHedwig,Evert,MuffinElZangano,Durrani,Pierre Vigier (pvigier),ElizaWy,Matthew Krohn (makrohn),Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-ladies,https://opengameart.org/content/lpc-7-womens-shirts,https://opengameart.org/content/lpc-jump-expanded,https://opengameart.org/content/lpc-be-seated,https://opengameart.org/content/lpc-revised-character-basics,https://gitlab.com/vagabondgame/lpc-characters,https://opengameart.org/content/lpc-male-jumping-animation-by-durrani,https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle
+    작가: bluecarrot16,JaidynReiman,Benjamin K. Smith (BenCreating),Evert,Eliza Wyatt (ElizaWy),TheraHedwig,MuffinElZangano,Durrani,Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-male-jumping-animation-by-durrani,https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle,https://opengameart.org/content/lpc-revised-character-basics,https://opengameart.org/content/lpc-be-seated,https://opengameart.org/content/lpc-runcycle-for-male-muscular-and-pregnant-character-bases-with-modular-heads,https://opengameart.org/content/lpc-jump-expanded,https://opengameart.org/content/lpc-character-bases
+- Solid (cape_solid) : cheongun, jerin, seolmu, yohui
+    작가: Nila122,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/lpc-roman-armor
+    작가: bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/lpc-roman-armor,http://opengameart.org/content/lpc-clothing-updates
+- Tattered (cape_tattered) : dojin, gwimyeon, hahu, heukmyo
+    작가: Nila122,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/lpc-roman-armor
+- Kimono (dress_kimono) : cheongun, choyeong, gwimyeon, jerin, yohui
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Sleeves (dress_kimono_longsleeve) : choyeong
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Sleeves Trim (dress_kimono_longsleeve_trim) : choyeong
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Oversized Sleeves (dress_kimono_oversize) : cheongun, gwimyeon, jerin, yohui
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Oversized Sleeves Trim (dress_kimono_oversize_trim) : cheongun, gwimyeon, jerin, yohui
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Kimono Trim (dress_kimono_trim) : cheongun, choyeong, gwimyeon, jerin, yohui
+    작가: JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm
+- Thick Eyebrows (eyebrows_thick) : aran, cheongun, choyeong, dojin, hahu, heukmyo, jerin, seolmu, yohui
+    작가: ElizaWy
+    라이선스: OGA-BY 3.0
+    주소: https://github.com/ElizaWy/LPC/tree/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Plain Mask (facial_mask_plain) : heukmyo
+    작가: Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-masks,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Armour (feet_armour) : seolmu
+    작가: Matthew Krohn (makrohn),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+- Basic Boots (feet_boots_basic) : cheongun, gwimyeon
+    작가: JaidynReiman,bluecarrot16,Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-expanded-socks-shoes
+- Folded Rim Boots (feet_boots_fold) : heukmyo
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+- Sandals (feet_sandals) : aran, hahu
+    작가: Nila122,JaidynReiman,Matthew Krohn (makrohn),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-roman-armor,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+- Basic Shoes (feet_shoes_basic) : choyeong, dojin, jerin, yohui
+    작가: JaidynReiman,Joe White,Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+    작가: JaidynReiman,bluecarrot16,Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+- Bangs bun (hair_bangs_bun) : choyeong
+    작가: ElizaWy,bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-hair,https://github.com/ElizaWy/LPC/blob/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- Cornrows (hair_cornrows) : cheongun
+    작가: ElizaWy,bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-hair,https://github.com/ElizaWy/LPC/blob/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- High ponytail (hair_high_ponytail) : yohui
+    작가: JaidynReiman,ElizaWy,bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-hair,https://opengameart.org/content/lpc-expanded-hair
+- Long messy (hair_long_messy) : aran
+    작가: Mandi Paugh,bluecarrot16
+    라이선스: CC-BY 3.0
+    주소: https://opengameart.org/content/puck-overland,https://opengameart.org/content/lpc-hair
+- Long straight (hair_long_straight) : hahu, seolmu
+    작가: JaidynReiman,thecilekli,bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-long-straight-hair-with-12-colors,https://opengameart.org/content/lpc-hair,https://opengameart.org/content/lpc-expanded-hair
+- Princess (hair_princess) : yohui
+    작가: JaidynReiman,Lanea Zimmerman (Sharm)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+- Long Topknot 2 (hair_topknot_long2) : dojin
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles,https://github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24
+- Xlong (hair_xlong) : jerin
+    작가: JaidynReiman,Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-expanded-xlong-hair
+- XLong Wavy (hair_xlong_wavy) : gwimyeon
+    작가: JaidynReiman,Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-expanded-xlong-hair
+- High Bun (hairext_high_bun) : cheongun, yohui
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-expanded-xlong-hair
+- Upward Horns (hat_accessory_horns_upward) : gwimyeon
+    작가: bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-helmets,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Kerchief (hat_headband_kerchief) : choyeong
+    작가: bluecarrot16,JaidynReiman,Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/more-lpc-clothes-and-hair,https://opengameart.org/content/lpc-pirates,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Tied Headband (hat_headband_tied) : aran, cheongun, yohui
+    작가: Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-lizard-headgear,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Kettle helm (hat_helmet_kettle) : hahu
+    작가: Johannes Sjölund (wulax),JaidynReiman,Napsio (Vitruvian Studio)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Norman helm (hat_helmet_norman) : seolmu
+    작가: ElizaWy,Sander Frenken (castelonia)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-realistic-helmet-pack,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Hood (hat_hood_cloth) : heukmyo
+    작가: Johannes Sjölund (wulax),JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- Cat Ears (head_ears_cat) : heukmyo
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites
+- Human Female (heads_human_female) : aran, choyeong, heukmyo, yohui
+    작가: bluecarrot16,Benjamin K. Smith (BenCreating),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/,https://opengameart.org/content/lpc-character-bases
+- Human Male (heads_human_male) : cheongun, dojin, hahu, seolmu
+    작가: bluecarrot16,Benjamin K. Smith (BenCreating),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-character-bases
+- Human Male Small (heads_human_male_small) : jerin
+    작가: ElizaWy,Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: 
+- Orc male (heads_orc_male) : gwimyeon
+    작가: bluecarrot16,Matthew Krohn (makrohn),Stephen Challener (Redshrike),Zi Ye
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/four-characters-my-lpc-entries,https://opengameart.org/content/sinbad-the-ogre,https://opengameart.org/content/lpc-male-sheets,https://opengameart.org/content/lpc-character-bases
+- Armour (legs_armour) : seolmu
+    작가: bluecarrot16,JaidynReiman,Michael Whitlock (bigbeargames),Matthew Krohn (makrohn),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+- Leggings (legs_leggings) : heukmyo
+    작가: bluecarrot16,ElizaWy,JaidynReiman,Mandi Paugh,William.Thompsonj,Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: http://opengameart.org/content/sara-wizard,https://opengameart.org/content/lpc-sara,https://opengameart.org/content/lpc-expanded-pants
+- Pantaloons (legs_pantaloons) : dojin, hahu
+    작가: Nila122,JaidynReiman,Johannes Sjölund (wulax),Stephen Challener (Redshrike)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-pirates,https://opengameart.org/content/more-lpc-clothes-and-hair,https://opengameart.org/content/lpc-expanded-pants
+- Belle skirt (legs_skirt_belle) : cheongun, choyeong, gwimyeon, jerin, yohui
+    작가: bluecarrot16,Matthew Krohn (makrohn),Lanea Zimmerman (Sharm)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-dress-in-combat-poses,http://opengameart.org/content/lpc-clothing-updates
+- Legion skirt (legs_skirts_legion) : aran
+    작가: bluecarrot16,Nila122,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-roman-armor,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-armour
+- Plain skirt (legs_skirts_plain) : aran, hahu, seolmu
+    작가: bluecarrot16,Pierre Vigier (pvigier),Johannes Sjölund (wulax),Ahmad3366,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+- Slit skirt (legs_skirts_slit) : heukmyo
+    작가: Nila122,ElizaWy,bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-clothes-and-hair,http://opengameart.org/content/lpc-clothing-updates
+- Jabot (neck_jabot) : jerin
+    작가: bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-pirates
+- Large Beaded Necklace (neck_necklace_beaded_large) : aran
+    작가: bluecarrot16
+    라이선스: CC0
+    주소: https://opengameart.org/content/lpc-jewelry
+- Legion (shoulders_legion) : dojin
+    작가: Nila122
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-roman-armor
+- Mantal (shoulders_mantal) : gwimyeon, seolmu
+    작가: bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-pirates
+- Cat Tail (tail_cat) : heukmyo
+    작가: JaidynReiman
+    라이선스: OGA-BY 3.0+
+    주소: https://opengameart.org/content/lpc-furry-ears-tails-for-rpg-sprites
+- Apron half (torso_aprons_apron_half) : choyeong
+    작가: ElizaWy,bluecarrot16
+    라이선스: OGA-BY 3.0
+    주소: http://opengameart.org/content/lpc-clothing-updates
+- Leather (torso_armour_leather) : heukmyo
+    작가: Michael Whitlock (bigbeargames),Matthew Krohn (makrohn),Johannes Sjölund (wulax),bluecarrot16,JaidynReiman
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women,https://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-armor
+- Plate (torso_armour_plate) : seolmu
+    작가: Napsio (Vitruvian Studio),JaidynReiman,bluecarrot16,Michael Whitlock (bigbeargames),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women
+- Longsleeve 2 (torso_clothes_longsleeve2) : heukmyo
+    작가: ElizaWy,JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: https://opengameart.org/content/lpc-revised-character-basics,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+- Sleeveless 2 (torso_clothes_sleeveless2) : aran, dojin, hahu
+    작가: ElizaWy,JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)
+    라이선스: OGA-BY 3.0
+    주소: http://opengameart.org/content/lpc-revised-character-basics,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
