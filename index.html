@@ -287,9 +287,9 @@ dialog .menu{display:grid;gap:8px}.menu4{display:grid;grid-template-columns:repe
 <noscript>자바스크립트를 켜야 합니다.</noscript>
 <script>
 // 새 판이 올라오면 브라우저에 남은 옛 화면 대신 새것을 연다
-const VER='1.2.1';if(location.protocol==='https:')fetch('ver.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{t=t.trim();if(/^[\d.]+$/.test(t)&&t!==VER&&!location.search.includes('v='+t))location.replace('?v='+t+location.hash)}).catch(()=>{});
+const VER='1.2.2';if(location.protocol==='https:')fetch('ver.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{t=t.trim();if(/^[\d.]+$/.test(t)&&t!==VER&&!location.search.includes('v='+t))location.replace('?v='+t+location.hash)}).catch(()=>{});
 'use strict';
-const REAL='https://kuvtcwmztiaakjuclcrp.supabase.co',KEY='sb_publishable_s3pEN8s78SMMDA2GY45bhQ_iBeH6rKr',NOWVER=140;
+const REAL='https://kuvtcwmztiaakjuclcrp.supabase.co',KEY='sb_publishable_s3pEN8s78SMMDA2GY45bhQ_iBeH6rKr',NOWVER=145;
 // 시험 주소는 이 기계(127.0.0.1, localhost)만 받는다. 다른 주소면 비밀번호가 샐 수 있어 무시한다
 const API=(()=>{const m=/^#api=(http:\/\/(?:127\.0\.0\.1|localhost)(?::\d{1,5})?)\/?$/.exec(location.hash);return m?m[1]:REAL})();
 const TKEY='gh_adm_tok|'+API;
@@ -299,7 +299,7 @@ const NOSHARD=['jeongho'],TIER={6:'유일',5:'신화',4:'전설',3:'일반'},EL=
 const twin=n=>HEROES.filter(h=>h[1]===n).length>1,HN={};for(const h of HEROES)HN[h[0]]=twin(h[1])?h[1]+'('+h[2]+')':h[1];
 const KIND=[['jade','옥'],['gold','강호무쌍 금전'],['iron','강호무쌍 정철'],['bgold','비무록 금전'],['biron','비무록 정철'],['qi','비무록 공력'],['astone','각성석'],['dust','인연 가루'],['tk_pick','픽업 뽑기권'],['tk_std','상시 뽑기권'],['tk_uni','유일 뽑기권'],['hero','영웅'],['shard','영웅 조각']],KN=Object.fromEntries(KIND);
 const ERR={auth:'다시 들어와 주세요.',lock:'너무 여러 번 시도했습니다. 10분 뒤에 다시 하세요.',short:'비밀번호는 10자 이상, 72바이트 이하로 정하세요.',done:'이미 처음 설정을 마쳤습니다. 비밀번호로 들어가세요.',bad:'넣은 값이 맞지 않습니다.',none:'찾을 수 없습니다. 이미 없어졌을 수 있습니다.',items:'물건을 다시 확인하세요. 개수는 1 이상이고 12가지까지입니다.',title:'제목을 넣으세요.',code:'쿠폰 번호는 한글, 영어 대문자, 숫자로 2~20자입니다.',already:'이미 있는 번호입니다.',nick_bad:'쓸 수 없는 별호입니다. 한글, 영어, 숫자로 2~10자이고 운영자 같은 말은 안 됩니다.',nick_used:'이미 다른 사람이 쓰는 별호입니다.',net:'서버에 닿지 않습니다. 인터넷을 확인하고 다시 하세요.',netw:'답을 받지 못했습니다. 이미 되었을 수 있으니 목록이나 기록을 먼저 확인하세요.',srv:'서버에 문제가 있습니다. 잠시 뒤에 다시 하세요.'};
-const READ=['state','stats','users','user','mails','coupons','chat','reports','guilds','log','login','logout'];
+const READ=['feats','state','stats','users','user','mails','coupons','chat','reports','guilds','log','login','logout'];
 const why=c=>ERR[c]||'하지 못했습니다. ('+c+')';
 class Bad extends Error{constructor(c){super(c);this.c=c}}
 
@@ -541,6 +541,13 @@ function ops(box){load(box,stats,r=>{
  const saveE=async()=>{const g=Number(eg.value),q=Number(eq.value);if(![g,q].every(x=>x>=1&&x<=10))return toast('배율은 1에서 10까지입니다.',1);if(eu.validity.badInput)return toast('날짜를 다시 고르세요.',1);if(eu.value&&eu.value<day()&&(g>1||q>1))return toast('끝나는 날이 이미 지났습니다.',1);const v={gold:g,qi:q,msg:em.value.trim(),until:eu.value};await save('event',v,g>1||q>1?'이벤트를 저장했습니다.':'이벤트를 껐습니다.');drawE(v)};
  const ew=sw('이벤트',async()=>{if(evOn(ev)){const v={...ev,gold:1,qi:1};await save('event',v,'이벤트를 껐습니다.');return drawE(v)}if(Number(eg.value)<=1&&Number(eq.value)<=1){eg.focus();return toast('배율을 1보다 크게 정하고 다시 켜세요.',1)}await saveE()});
  put(es,h('div',{class:'hd'},ic('party',46),h('div',{class:'grow'},h('h2',null,'이벤트'),et),ew),form(saveE,h('p',{class:'sub'},'1은 평소와 같습니다. 둘 다 1이면 이벤트가 없습니다.'),h('div',{class:'two'},field('강호무쌍 금전',eg,'1~10배'),field('비무록 공력',eq,'1~10배')),field('안내 글',em),field('끝나는 날',eu,'비우면 끌 때까지 이어집니다.'),h('div',{class:'row'},send('이벤트 저장'),h('button',{type:'button',onclick:()=>eu.value=''},'날짜 비우기'))));drawE(E);
+ // 기간 이벤트: 연말 던전과 비무 잔치
+ const fs=h('section',{class:'sec'});put(fs,hd('기간 이벤트','box'),none('불러오는 중'));
+ call('fest').then(x=>{const F=x.fest||{};const one=(k,t,i,d)=>{let U=F[k]?.until||'';const st=h('p',{class:'state'}),u=h('input',{type:'date',value:U||'2027-01-10'}),w=sw(t,()=>keepF(live()?'':u.value)),b=h('section',{class:'sub2'}),live=()=>!!U&&U>=day();
+  const drawF=()=>{w.setAttribute('aria-checked',String(live()));st.textContent=live()?U+'까지 열림':U?'날짜가 지나 닫힘':'닫힘'};
+  const keepF=async v=>{if(v===''&&!live()||v&&u.validity.badInput)return toast('끝나는 날을 고르세요.',1);if(v&&v<day())return toast('끝나는 날이 이미 지났습니다.',1);await call('fest',{k,until:v});U=v;toast(v?t+': '+v+'까지 엽니다.':t+': 닫았습니다.');drawF()};
+  put(b,h('div',{style:'display:flex;align-items:center;gap:10px'},ic(i,40),h('div',{class:'grow'},h('b',{style:'font-size:19px;color:var(--teal)'},t),st),w),none(d),form(()=>u.value?keepF(u.value):toast('끝나는 날을 고르세요.',1),field('끝나는 날',u),send('저장')));drawF();return b};
+  put(fs,hd('기간 이벤트','box'),none('바꾸면 접속해 있는 유저에게도 2분 안에 반영됩니다.'),h('div',{class:'cols'},one('ny','섣달그믐 보물굴','box','비무록의 연말 던전입니다. 하루 세 번 옥과 뽑기권, 각성석을 줍니다.'),one('duelev','비무 잔치','battle','비무에서 이기면 옥이 두 배(80개)가 되고, 그날 1, 3, 5, 7, 9승째에 뽑기권과 각성석이 붙습니다.')))},e=>{put(fs,hd('기간 이벤트','box'),h('p',{class:'err'},why(e.c)))});
  // 공지
  let N=(Array.isArray(c.notice)?c.notice:[]).map(x=>({t:String(x?.t??''),b:String(x?.b??''),at:String(x?.at??'')}));const nb=h('ul',{class:'nitem'}),nt=h('span',{class:'sub'}),np=h('div',{class:'letter'}),nd=h('p',{class:'warn',hidden:true},'아직 저장하지 않았습니다. 공지 저장을 눌러야 유저에게 보입니다.'),dirty=()=>{nd.hidden=false;look()};
  const look=()=>put(np,N.length?N.map((x,i)=>[i>0&&h('div',{style:'border-top:1px solid var(--line)'}),h('b',{style:'font-size:18px;color:var(--teal)'},x.t||'제목'),x.b&&h('p',{class:'pre'},x.b),x.at&&h('span',{class:'sub'},x.at)]):none('공지가 없으면 이 창은 뜨지 않습니다.'),N.length>0&&h('span',{class:'fake',style:'justify-self:stretch'},'확인'));
@@ -555,12 +562,13 @@ function ops(box){load(box,stats,r=>{
  // 막을 말
  const bt=h('span',{class:'sub'}),bi=h('textarea',{style:'min-height:180px',autocapitalize:'off',spellcheck:'false'}),B=Array.isArray(c.bad)?c.bad.map(String):[];bi.value=B.join('\n');bt.textContent=B.length+'개';
  const fB=form(async()=>{const l=[...new Set(bi.value.split('\n').map(x=>x.trim()).filter(Boolean))],one=l.filter(x=>[...x].length<2);if(one.length&&!await ask('한 글자 말이 있습니다',['"'+one.join(', ')+'"이(가) 들어간 모든 대화와 별호가 걸립니다.'],'그대로 저장',1))return;await save('bad',l,'막을 말을 저장했습니다.');bi.value=l.join('\n');bt.textContent=l.length+'개'},h('p',{class:'sub'},'한 줄에 하나씩 씁니다. 대화에서는 별표로 가려지고 별호에는 쓸 수 없습니다.'),field('막을 말',bi),send('막을 말 저장'));
- put(box,h('div',{class:'page'},h('div',{class:'cols'},ms,es),h('section',{class:'sec'},hd('공지','quest',nt),fN),h('div',{class:'cols'},fold('최소 버전','swap',vt,fV),fold('막을 말','boss',bt,fB))))})}
+ put(box,h('div',{class:'page'},h('div',{class:'cols'},ms,es),fs,h('section',{class:'sec'},hd('공지','quest',nt),fN),h('div',{class:'cols'},fold('최소 버전','swap',vt,fV),fold('막을 말','boss',bt,fB))))})}
 
 // 6 대화와 신고
 function talk(box){
  const seg=h('div',{class:'seg'}),b=h('div');put(box,h('div',{class:'page'},seg,b));
- const draw=()=>{put(seg,[['rep','신고'],['all','전체 대화']].map(x=>h('button',{type:'button',class:S.seg===x[0]?'on':'','aria-pressed':String(S.seg===x[0]),onclick:()=>{S.seg=x[0];draw()}},x[1])));const n=h('div');put(b,n);S.seg==='rep'?reps(n):chats(n)};draw()}
+ const draw=()=>{put(seg,[['rep','신고'],['all','전체 대화'],['feat','득템 알림']].map(x=>h('button',{type:'button',class:S.seg===x[0]?'on':'','aria-pressed':String(S.seg===x[0]),onclick:()=>{S.seg=x[0];draw()}},x[1])));const n=h('div');put(b,n);S.seg==='rep'?reps(n):S.seg==='feat'?featsV(n):chats(n)};draw()}
+function featsV(box){load(box,()=>call('feats'),r=>put(box,h('section',{class:'sec'},none('게임 화면 위로 지나가고 대화창에 남는 소식입니다. 최근 100개까지 보입니다. 가리면 아직 못 본 유저에게는 뜨지 않습니다.'),r.list.length?h('ul',{class:'list g2'},r.list.map(c=>talkRow(c,'',null))):empty('party','아직 소식이 없습니다. 유저가 신화 영웅이나 신병이기를 얻으면 이곳에 쌓입니다.'))))}
 const muteAsk=async(uid,nick)=>{const v=await modal(done=>h('div',{class:'stack'},h('h2',{class:'u'},(nick||'이 유저')+'의 대화 막기'),h('p',null,'얼마 동안 막을까요?'),h('div',{class:'menu'},MUTE.map(m=>h('button',{type:'button',onclick:()=>done(m)},m[1])),h('button',{type:'button',onclick:()=>done()},'그만두기'))));if(!v)return false;await call('user_set',{uid,mute:v[0]});toast(v[1]+' 동안 대화를 막았습니다.');return true};
 function reps(box){load(box,async()=>{const [r,c]=await Promise.all([call('reports'),call('chat')]);return [r.list,new Map(c.list.map(x=>[x.id,x.hid]))]},([l,hid])=>{
  const cnt=()=>{const n=l.filter(x=>!x.done).length;S.rep=l.length<100?n:Math.max(S.rep,n);nav()};cnt();
