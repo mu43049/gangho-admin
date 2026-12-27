@@ -288,7 +288,7 @@ dialog .menu{display:grid;gap:8px}.menu4{display:grid;grid-template-columns:repe
 <noscript>자바스크립트를 켜야 합니다.</noscript>
 <script>
 // 새 판이 올라오면 브라우저에 남은 옛 화면 대신 새것을 연다
-const VER='2.1.0';if(location.protocol==='https:')fetch('ver.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{t=t.trim();if(/^[\d.]+$/.test(t)&&t!==VER&&!location.search.includes('v='+t))location.replace('?v='+t+location.hash)}).catch(()=>{});
+const VER='2.2.0';if(location.protocol==='https:')fetch('ver.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{t=t.trim();if(/^[\d.]+$/.test(t)&&t!==VER&&!location.search.includes('v='+t))location.replace('?v='+t+location.hash)}).catch(()=>{});
 'use strict';
 const REAL='https://kuvtcwmztiaakjuclcrp.supabase.co',KEY='sb_publishable_s3pEN8s78SMMDA2GY45bhQ_iBeH6rKr',NOWVER=200;
 // 시험 주소는 이 기계(127.0.0.1, localhost)만 받는다. 다른 주소면 비밀번호가 샐 수 있어 무시한다
@@ -300,7 +300,7 @@ const NOSHARD=['jeongho'],TIER={6:'유일',5:'신화',4:'전설',3:'일반'},EL=
 const twin=n=>HEROES.filter(h=>h[1]===n).length>1,HN={};for(const h of HEROES)HN[h[0]]=twin(h[1])?h[1]+'('+h[2]+')':h[1];
 const KIND=[['jade','옥'],['gold','강호무쌍 금전'],['iron','강호무쌍 정철'],['bgold','비무록 금전'],['biron','비무록 정철'],['qi','비무록 공력'],['astone','각성석'],['dust','인연 가루'],['tae','태초의 조각'],['tk_pick','픽업 뽑기권'],['tk_std','상시 뽑기권'],['tk_uni','유일 뽑기권'],['hero','영웅'],['shard','영웅 조각']],KN=Object.fromEntries(KIND);
 const ERR={slow:'지금 바꾸는 중입니다. 잠시 뒤 다시 하세요.',auth:'다시 들어와 주세요.',lock:'너무 여러 번 시도했습니다. 10분 뒤에 다시 하세요.',short:'비밀번호는 10자 이상, 72바이트 이하로 정하세요.',done:'이미 처음 설정을 마쳤습니다. 비밀번호로 들어가세요.',bad:'넣은 값이 맞지 않습니다.',none:'찾을 수 없습니다. 이미 없어졌을 수 있습니다.',items:'물건을 다시 확인하세요. 개수는 1 이상이고 12가지까지입니다.',title:'제목을 넣으세요.',code:'쿠폰 번호는 한글, 영어 대문자, 숫자로 2~20자입니다.',already:'이미 있는 번호입니다.',nick_bad:'쓸 수 없는 별호입니다. 한글, 영어, 숫자로 2~10자이고 운영자 같은 말은 안 됩니다.',nick_used:'이미 다른 사람이 쓰는 별호입니다.',net:'서버에 닿지 않습니다. 인터넷을 확인하고 다시 하세요.',netw:'답을 받지 못했습니다. 이미 되었을 수 있으니 목록이나 기록을 먼저 확인하세요.',srv:'서버에 문제가 있습니다. 잠시 뒤에 다시 하세요.'};
-const READ=['save_list','crash','rank','feats','state','stats','users','user','mails','coupons','chat','reports','guilds','log','login','logout'];
+const READ=['save_list','crash','evs','rank','feats','state','stats','users','user','mails','coupons','chat','reports','guilds','log','login','logout'];
 const why=c=>ERR[c]||'하지 못했습니다. ('+c+')';
 class Bad extends Error{constructor(c){super(c);this.c=c}}
 
@@ -571,7 +571,26 @@ function ops(box){load(box,stats,r=>{
  // 막을 말
  const bt=h('span',{class:'sub'}),bi=h('textarea',{style:'min-height:180px',autocapitalize:'off',spellcheck:'false'}),B=Array.isArray(c.bad)?c.bad.map(String):[];bi.value=B.join('\n');bt.textContent=B.length+'개';
  const fB=form(async()=>{const l=[...new Set(bi.value.split('\n').map(x=>x.trim()).filter(Boolean))],one=l.filter(x=>[...x].length<2);if(one.length&&!await ask('한 글자 말이 있습니다',['"'+one.join(', ')+'"이(가) 들어간 모든 대화와 별호가 걸립니다.'],'그대로 저장',1))return;await save('bad',l,'막을 말을 저장했습니다.');bi.value=l.join('\n');bt.textContent=l.length+'개'},h('p',{class:'sub'},'한 줄에 하나씩 씁니다. 대화에서는 별표로 가려지고 별호에는 쓸 수 없습니다.'),field('막을 말',bi),send('막을 말 저장'));
- put(box,h('div',{class:'page'},h('div',{class:'cols'},ms,es),fs,h('section',{class:'sec'},hd('공지','quest',nt),fN),h('div',{class:'cols'},fold('최소 버전','swap',vt,fV),fold('막을 말','boss',bt,fB))))})}
+ // 강호 행사: 출석, 임무, 증표 교환소를 묶은 기간 행사. 게임을 새로 내지 않고 연다
+ const xs=h('section',{class:'sec'});put(xs,hd('강호 행사','party'),none('불러오는 중'));
+ const XP={att:[[['jade',100]],[['tk_std',2]],[['astone',2]],[['jade',200]],[['tk_pick',2]],[['dust',10]],[['tk_pick',3],['jade',300]]],
+  ms:[['fight',50,[['jade',150]],''],['dungeon',10,[['tk_pick',1]],''],['tower',5,[['astone',2]],''],['up',300,[['jade',100]],''],['raid',5,[['tk_pick',1],['jade',100]],'']],
+  tok:{fight:1,dungeon:5,raid:5},shop:[[[['tk_pick',1]],40,5],[[['astone',1]],25,10],[[['dust',5]],15,10],[[['tk_uni',1]],300,1]]};
+ const xsum=e=>[Array.isArray(e.att)&&e.att.length&&'출석 '+e.att.length+'일',Array.isArray(e.ms)&&e.ms.length&&'임무 '+e.ms.length+'개',Array.isArray(e.shop)&&e.shop.length&&'교환소 '+e.shop.length+'칸'].filter(Boolean).join(', ')||'내용 없음';
+ function drawX(L){
+  const keepX=async(n,m)=>{const r=await call('evs',{evs:n});toast(m);drawX(r.evs||[])};
+  const nm=h('input',{type:'text',maxlength:'16',autocomplete:'off',placeholder:'예: 새해맞이 잔치'}),sb=h('input',{type:'text',maxlength:'40',autocomplete:'off',placeholder:'예: 날마다 들러 상을 받는다'}),fr=h('input',{type:'date',value:day()}),un=h('input',{type:'date'}),ck=(t,on)=>{const i=h('input',{type:'checkbox'});i.checked=on;return [h('label',{style:'display:flex;gap:8px;align-items:center'},i,t),i]},[la,ca]=ck('출석 7일 (옥, 뽑기권, 각성석)',true),[lm,cm]=ck('임무 5개 (사냥터, 비경, 탑, 수련, 토벌대)',true),[ls,cs]=ck('증표 교환소 4칸 (싸워서 증표를 모아 뽑기권으로 바꿈)',false);
+  const raw=h('textarea',{spellcheck:'false',style:'min-height:220px;font-family:monospace;font-size:13px'});raw.value=JSON.stringify(L,null,1);
+  put(xs,hd('강호 행사','party',h('span',{class:'sub'},L.length+' / 5')),none('출석, 임무, 증표 교환소를 묶은 기간 행사입니다. 열면 게임의 「오늘 할 일」과 메뉴의 「행사」에 나타납니다. 2.3.0부터 보입니다.'),
+   L.length?h('ul',{class:'list'},L.map((e,i)=>h('li',null,h('div',null,h('span',{class:'nm'},e.t),tag(e.until<day()?'끝남':(e.from||'')>day()?'열릴 예정':'열림',e.until<day()?'':'j')),h('div',{class:'sub'},(e.from||'바로')+' ~ '+e.until+', '+xsum(e)),h('div',null,btn('닫기',async()=>{if(await ask('행사를 닫을까요?',['「'+e.t+'」 행사를 지웁니다. 유저가 아직 받지 않은 상은 받을 수 없게 됩니다.'],'닫기',1))await keepX(L.filter((_,j)=>j!==i),'행사를 닫았습니다.')},'warnb'))))):none('열린 행사가 없습니다.'),
+   L.length<5&&h('details',{class:'fold'},h('summary',null,h('b',null,'새 행사 열기')),form(async()=>{const t=nm.value.trim();if(!t)return toast('행사 이름을 넣으세요.',1);if(!un.value||un.validity.badInput)return toast('끝나는 날을 고르세요.',1);if(un.value<day())return toast('끝나는 날이 이미 지났습니다.',1);if(fr.value&&fr.value>un.value)return toast('시작하는 날이 끝나는 날보다 늦습니다.',1);if(!ca.checked&&!cm.checked&&!cs.checked)return toast('출석, 임무, 교환소 가운데 하나는 골라야 합니다.',1);
+     const e={id:'e'+Date.now().toString(36).slice(-8),t,s:sb.value.trim(),from:fr.value||day(),until:un.value};if(ca.checked)e.att=XP.att;if(cm.checked)e.ms=XP.ms;if(cs.checked){e.tok=XP.tok;e.shop=XP.shop}
+     if(!await ask('행사를 열까요?',['「'+t+'」: '+e.from+' ~ '+e.until,xsum(e),'접속해 있는 유저에게는 다음에 게임을 켤 때 보입니다.'],'열기'))return;await keepX([...L,e],'행사를 열었습니다.')},
+    field('행사 이름',nm,'16자까지'),field('한 줄 설명',sb),h('div',{class:'two'},field('시작하는 날',fr),field('끝나는 날',un)),h('div',{class:'stack'},la,lm,ls),h('div',null,send('행사 열기')))),
+   h('details',{class:'fold'},h('summary',null,h('b',null,'상과 임무를 직접 고치기')),form(async()=>{let n;try{n=JSON.parse(raw.value)}catch(e){return toast('글의 모양이 맞지 않습니다. 괄호와 쉼표를 확인하세요.',1)}if(!Array.isArray(n))return toast('맨 바깥은 [ ] 여야 합니다.',1);if(!await ask('이대로 저장할까요?',['행사 '+n.length+'개를 저장합니다. 이미 받은 유저의 기록은 행사 번호(id)가 같으면 이어집니다.'],'저장'))return;await keepX(n,'행사를 저장했습니다.')},
+    h('p',{class:'sub'},'상은 [["jade",100],["tk_pick",1]] 꼴입니다. 물건: jade 옥, tk_std 상시권, tk_pick 픽업권, tk_uni 유일권, astone 각성석, dust 인연 가루, qi 공력, bgold 비무록 금전, biron 비무록 정철. 임무는 ["열쇠", 수, 상, ""] 이고 열쇠는 fight 사냥터, dungeon 비경, tower 탑, raid 토벌대, up 수련, forge 단련, pull 뽑기, arena 비무대입니다.'),raw,h('div',null,send('저장')))))}
+ call('evs').then(x=>drawX(x.evs||[]),e=>put(xs,hd('강호 행사','party'),h('p',{class:'err'},e.c==='bad'?'서버에 아직 이 기능이 없습니다. feat_admin.sql을 돌리면 켜집니다.':why(e.c))));
+ put(box,h('div',{class:'page'},h('div',{class:'cols'},ms,es),fs,xs,h('section',{class:'sec'},hd('공지','quest',nt),fN),h('div',{class:'cols'},fold('최소 버전','swap',vt,fV),fold('막을 말','boss',bt,fB))))})}
 
 // 6 대화와 신고
 function talk(box){
@@ -619,7 +638,7 @@ const CFGN={maint:'점검',minver:'최소 버전',notice:'공지',bad:'막을 �
 function logText(a){const p=a.p||{};switch(a.op){
  case 'login':return ['들어옴'];case 'setup':return ['처음 설정'];case 'pw':return ['비밀번호 바꿈'];
  case 'user_set':{const o=[];if('banned' in p)o.push(p.banned?'차단':'차단 풀기');if('mute' in p)o.push(p.mute?'대화 막기 '+((MUTE.find(m=>m[0]===p.mute)||[])[1]||p.mute+'시간'):'대화 막기 풀기');if('hide' in p)o.push(p.hide?'순위에서 숨김':'순위에 다시 보임');if('adm' in p)o.push(p.adm?'운영자로 표시':'운영자 표시 뗌');if('nick' in p)o.push('별호 바꿈: '+p.nick);if('memo' in p)o.push('메모: '+(p.memo||'지움'));return ['유저 고침',o.join(', ')]}
- case 'save_back':case 'save_pick':return ['저장 되돌림'];case 'move':return ['옮기기 번호 만듦'];case 'acct_clear':return ['비밀번호 풂'];
+ case 'save_back':case 'save_pick':return ['저장 되돌림'];case 'evs':return ['강호 행사 바꿈'];case 'move':return ['옮기기 번호 만듦'];case 'acct_clear':return ['비밀번호 풂'];
  case 'mail':return [p.all?'모두에게 선물':'한 명에게 선물',p.title+', '+items(p.items)+', '+p.days+'일'+(p.late?', 새로 가입하는 사람도':'')];case 'mail_stop':return ['선물 멈춤',p.id+'번 선물'];
  case 'coupon':return ['쿠폰 만듦',(p.code||'저절로 만든 번호')+', '+items(p.items)];case 'coupon_set':return [p.live?'쿠폰 켬':'쿠폰 끔',p.code];
  case 'cfg':{const v=p.v;return [(CFGN[p.k]||p.k)+' 바꿈',p.k==='maint'?(v.on?'켬':'끔')+(v.msg?', '+v.msg:''):p.k==='event'?(evText(v)||'없음'):p.k==='minver'?String(v):Array.isArray(v)?v.length+'개':'']}
@@ -629,7 +648,7 @@ function logs(box){
  const f=form(async()=>{const x=!o.value?'지금 비밀번호를 넣으세요.':pwErr(a.value,b.value);er.textContent=x;if(x)return;
   try{await call('pw',{old:o.value,pw:a.value})}catch(e){if(e.c==='auth'){await call('log');er.textContent='지금 비밀번호가 다릅니다.';return}if(e.c==='netw'){er.textContent='답을 받지 못했습니다. 다시 들어갈 때 새 비밀번호를 먼저 넣어 보세요.';return}er.textContent=why(e.c);return}
   keep('');gate('비밀번호를 바꿨습니다. 새 비밀번호로 들어오세요.')},who(),field('지금 비밀번호',o),field('새 비밀번호',a,'10자 이상'),field('새 비밀번호 한 번 더',b),er,h('p',{class:'sub'},'바꾸면 모든 기기에서 나가집니다.'),send('비밀번호 바꾸기'));
- const LI={login:'key',setup:'key',pw:'key',user_set:'hero',save_back:'chest',save_pick:'chest',move:'key',mail:'box',mail_stop:'box',coupon:'pass',coupon_set:'pass',cfg:'party',chat_hide:'mail',report_done:'boss',guild_del:'flag',rating:'battle',season:'battle',fame:'star',gboss:'boss',gwar:'road',fest:'box'};
+ const LI={login:'key',setup:'key',pw:'key',user_set:'hero',save_back:'chest',save_pick:'chest',evs:'party',move:'key',mail:'box',mail_stop:'box',coupon:'pass',coupon_set:'pass',cfg:'party',chat_hide:'mail',report_done:'boss',guild_del:'flag',rating:'battle',season:'battle',fame:'star',gboss:'boss',gwar:'road',fest:'box'};
  put(box,h('div',{class:'cols'},sec('기록','quest',list),h('div',{class:'col'},h('section',{class:'sec'},hd('나가기','key'),h('p',{class:'sub'},'한 번에 한 기기만 들어올 수 있고, 12시간이 지나면 저절로 나가집니다.'),h('div',null,btn('나가기',async()=>{let m='나갔습니다.';try{await call('logout')}catch(e){if(e.c!=='auth')m='이 기기에서는 나갔지만 서버에 알리지 못했습니다.'}keep('');gate(m)}))),h('details',{class:'sec fold'},h('summary',null,ic('lock',34),h('h2',null,'비밀번호 바꾸기')),f))));
  load(list,()=>call('log'),r=>put(list,r.list.length?h('ul',{class:'list'},r.list.map(x=>{const [t,d]=logText(x);return h('li',null,h('div',{class:'lead'},ic(LI[x.op]||'quest',38),h('div',{class:'grow'},h('div',{class:'nm'},t),d&&h('div',null,d),h('div',{class:'sub'},when(x.at))),x.p?.uid&&h('button',{type:'button',onclick:()=>go('user',x.p.uid)},'유저 보기')))})):empty('quest','기록이 없습니다.')))}
 
